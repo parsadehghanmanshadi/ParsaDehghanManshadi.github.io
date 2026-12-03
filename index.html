@@ -1,811 +1,1634 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Parsa Dehghan Manshadi | #1 Ethical Hacker & Python Developer from Iran</title>
-<meta name="description" content="Parsa Dehghan Manshadi — Iran's leading ethical hacker, Python developer, and cybersecurity expert. Expert in penetration testing, Kali Linux, Django, CCNA, CTF competitions.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#06090f;--bg1:#0a0e1a;--bg2:#0d1324;--bg3:#101828;
-  --green:#00ff88;--greend:#00cc6a;--cyan:#00d4ff;--violet:#9333ea;--pink:#f472b6;
-  --text:#e2e8f0;--muted:#8892b0;--border:#1a2840;--border2:#253354;
-  --disp:'Space Grotesk',sans-serif;--mono:'JetBrains Mono',monospace;--body:'Inter',sans-serif;
-  --ease:cubic-bezier(.4,0,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);
-}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--body);overflow-x:hidden;line-height:1.6;cursor:none}
-::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--green);border-radius:2px}
-::selection{background:rgba(0,255,136,.18);color:var(--green)}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parsa Dehghan Manshadi | Computer Engineering Student &amp; Python Developer</title>
+  <meta name="description" content="Explore the portfolio of Parsa Dehghan Manshadi, Computer Engineering student at the University of Yazd, Python developer, and technology enthusiast with 5+ years of technical learning." />
+  <meta name="keywords" content="Parsa Dehghan Manshadi, PARSA.DEV, Computer Engineering, University of Yazd, Yazd University, Python Developer, Django, REST APIs, Linux, MikroTik, Software Engineering, Portfolio" />
+  <meta name="author" content="Parsa Dehghan Manshadi" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#080B0A" />
+  <link rel="canonical" href="https://parsadehghanmanshadi.github.io/" />
 
-/* ── CURSOR ── */
-.cur-dot,.cur-ring{position:fixed;pointer-events:none;z-index:99999;border-radius:50%;transform:translate(-50%,-50%);will-change:transform}
-.cur-dot{width:6px;height:6px;background:var(--green);transition:width .2s,height .2s,background .2s,opacity .2s;box-shadow:0 0 8px var(--green)}
-.cur-ring{width:38px;height:38px;border:1.5px solid rgba(0,255,136,.5);transition:width .4s var(--spring),height .4s var(--spring),border-color .3s,background .3s}
-.cur-dot.hover{width:10px;height:10px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
-.cur-ring.hover{width:56px;height:56px;border-color:rgba(0,212,255,.7);background:rgba(0,212,255,.05)}
-.cur-dot.click{width:4px;height:4px}
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080B0A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2300D9A5' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2300D9A5'%3EPD%3C/text%3E%3C/svg%3E" />
 
-/* ── LOADER ── */
-#loader{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;transition:opacity .7s var(--ease),visibility .7s}
-#loader.out{opacity:0;visibility:hidden}
-.ld-logo{font-family:var(--mono);font-size:1.5rem;font-weight:700;color:var(--green);letter-spacing:.15em;animation:ldPulse 1.2s ease-in-out infinite alternate}
-@keyframes ldPulse{from{text-shadow:0 0 10px var(--green)}to{text-shadow:0 0 30px var(--green),0 0 60px var(--green)}}
-.ld-track{width:240px;height:2px;background:var(--border);border-radius:1px;overflow:hidden}
-.ld-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--green),var(--cyan));border-radius:1px;transition:width .1s linear}
-.ld-pct{font-family:var(--mono);font-size:.75rem;color:var(--muted);letter-spacing:.1em}
-.ld-status{font-family:var(--mono);font-size:.7rem;color:rgba(0,255,136,.5);letter-spacing:.2em;min-height:1em}
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://parsadehghanmanshadi.github.io/" />
+  <meta property="og:title" content="Parsa Dehghan Manshadi | Computer Engineering Student &amp; Python Developer" />
+  <meta property="og:description" content="Explore the portfolio of Parsa Dehghan Manshadi, Computer Engineering student at the University of Yazd, Python developer, and technology enthusiast with 5+ years of technical learning." />
+  <meta property="og:image" content="https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg" />
+  <meta property="og:image:secure_url" content="https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg" />
+  <meta property="og:image:alt" content="Parsa Dehghan Manshadi — Computer Engineering Student & Python Developer" />
+  <meta property="og:site_name" content="PARSA.DEV — DIGITAL ENGINEERING" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="profile:first_name" content="Parsa" />
+  <meta property="profile:last_name" content="Dehghan Manshadi" />
 
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:500;height:68px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);background:rgba(6,9,15,.85);border-bottom:1px solid var(--border);transition:box-shadow .3s}
-nav.scrolled{box-shadow:0 4px 40px rgba(0,0,0,.5)}
-.nav-logo{font-family:var(--mono);font-weight:700;font-size:1rem;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:.1em;transition:all .3s}
-.nav-logo:hover{text-shadow:0 0 20px var(--green)}
-.nav-logo .bk{color:var(--cyan)}.nav-logo .dim{color:var(--text)}
-.nav-ul{display:flex;list-style:none;gap:2.2rem;align-items:center}
-.nav-ul a{font-size:.875rem;font-weight:500;color:var(--muted);text-decoration:none;position:relative;transition:color .25s;letter-spacing:.02em}
-.nav-ul a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:linear-gradient(90deg,var(--green),var(--cyan));transition:width .3s var(--ease)}
-.nav-ul a:hover,.nav-ul a.on{color:var(--text)}
-.nav-ul a:hover::after,.nav-ul a.on::after{width:100%}
-.nav-cta{padding:.42rem 1.1rem !important;border:1px solid rgba(0,255,136,.4) !important;border-radius:6px;color:var(--green) !important;transition:all .3s !important}
-.nav-cta::after{display:none !important}
-.nav-cta:hover{background:rgba(0,255,136,.08) !important;border-color:var(--green) !important;box-shadow:0 0 20px rgba(0,255,136,.2)}
-.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:4px}
-.ham span{display:block;width:24px;height:1.5px;background:var(--text);transition:all .35s var(--ease)}
-.ham.on span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
-.ham.on span:nth-child(2){opacity:0;transform:translateX(-8px)}
-.ham.on span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
-.mob-nav{position:fixed;inset:68px 0 0;z-index:490;background:rgba(6,9,15,.97);backdrop-filter:blur(24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;transform:translateX(100%);transition:transform .45s var(--ease)}
-.mob-nav.on{transform:none}
-.mob-nav a{font-family:var(--disp);font-size:2.2rem;font-weight:700;color:var(--muted);text-decoration:none;transition:color .2s,text-shadow .2s}
-.mob-nav a:hover{color:var(--green);text-shadow:0 0 30px var(--green)}
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://parsadehghanmanshadi.github.io/" />
+  <meta name="twitter:title" content="Parsa Dehghan Manshadi | Computer Engineering Student &amp; Python Developer" />
+  <meta name="twitter:description" content="Computer Engineering student at the University of Yazd, Python developer, and technology enthusiast with 5+ years of technical learning." />
+  <meta name="twitter:image" content="https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg" />
 
-/* ── HERO ── */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:0 5%;overflow:hidden}
-#mc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.07}
-.orb{position:absolute;border-radius:50%;filter:blur(100px);pointer-events:none;will-change:transform}
-.ob1{width:500px;height:500px;background:rgba(0,255,136,.07);top:-15%;left:-8%;animation:ob1 10s ease-in-out infinite}
-.ob2{width:400px;height:400px;background:rgba(0,212,255,.06);bottom:5%;right:-5%;animation:ob2 13s ease-in-out infinite}
-.ob3{width:300px;height:300px;background:rgba(147,51,234,.05);top:40%;left:45%;animation:ob3 8s ease-in-out infinite}
-@keyframes ob1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,50px) scale(1.1)}}
-@keyframes ob2{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,-40px) scale(1.15)}}
-@keyframes ob3{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.3)}}
-
-/* floating code */
-.fc{position:absolute;font-family:var(--mono);font-size:.68rem;color:rgba(0,255,136,.1);pointer-events:none;animation:fcUp linear infinite;white-space:nowrap;letter-spacing:.05em}
-@keyframes fcUp{0%{transform:translateY(110vh);opacity:0}5%{opacity:1}90%{opacity:.6}100%{transform:translateY(-10vh);opacity:0}}
-
-.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1200px;margin:0 auto;width:100%;padding-top:68px}
-.hero-l{display:flex;flex-direction:column}
-.h-eye{font-family:var(--mono);font-size:.78rem;color:var(--green);letter-spacing:.2em;margin-bottom:1.2rem;opacity:0;animation:fadeUp .6s var(--ease) .3s forwards}
-.h-name{font-family:var(--disp);font-size:clamp(2.8rem,5.5vw,4.6rem);font-weight:700;line-height:1.04;letter-spacing:-.035em;margin-bottom:1.2rem;opacity:0;animation:fadeUp .6s var(--ease) .48s forwards}
-.h-n1{display:block;color:var(--text)}
-.h-n2{display:block;background:linear-gradient(125deg,var(--green) 0%,var(--cyan) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;position:relative}
-/* glitch */
-.glitch{position:relative}
-.glitch::before,.glitch::after{content:attr(data-text);position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(125deg,var(--green),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.glitch::before{animation:gl1 7s infinite;clip-path:polygon(0 25%,100% 25%,100% 55%,0 55%)}
-.glitch::after{animation:gl2 7s infinite .06s;clip-path:polygon(0 65%,100% 65%,100% 85%,0 85%)}
-@keyframes gl1{0%,82%,100%{transform:translate(0);filter:none}84%{transform:translate(-5px,2px);filter:brightness(2) hue-rotate(90deg)}86%{transform:translate(5px,-2px)}88%{transform:translate(-3px,1px)}90%{transform:translate(0)}}
-@keyframes gl2{0%,84%,100%{transform:translate(0);filter:none}86%{transform:translate(5px,-1px);filter:brightness(2) hue-rotate(-90deg)}88%{transform:translate(-5px,2px)}90%{transform:translate(2px,-1px)}92%{transform:translate(0)}}
-
-.h-role{font-family:var(--mono);font-size:1.15rem;color:var(--cyan);margin-bottom:1.7rem;height:1.8rem;overflow:hidden;opacity:0;animation:fadeUp .6s var(--ease) .66s forwards}
-.h-caret{display:inline-block;width:2px;height:1.1em;background:var(--cyan);margin-left:2px;vertical-align:middle;animation:blink .8s step-end infinite}
-@keyframes blink{50%{opacity:0}}
-.h-desc{font-size:1.03rem;color:var(--muted);line-height:1.95;max-width:490px;margin-bottom:2.2rem;opacity:0;animation:fadeUp .6s var(--ease) .84s forwards}
-.h-desc strong{color:var(--text);font-weight:600}
-.h-btns{display:flex;gap:.9rem;flex-wrap:wrap;opacity:0;animation:fadeUp .6s var(--ease) 1.02s forwards}
-
-/* magnetic btn */
-.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.8rem;font-weight:700;font-size:.9rem;border-radius:7px;text-decoration:none;transition:box-shadow .3s,background .3s;cursor:none;will-change:transform}
-.btn-g{background:var(--green);color:#06090f;border:1px solid var(--green)}
-.btn-g:hover{background:#00e87a;box-shadow:0 0 40px rgba(0,255,136,.5)}
-.btn-gh{background:transparent;color:var(--text);border:1px solid var(--border2)}
-.btn-gh:hover{border-color:var(--muted)}
-
-/* terminal */
-.hero-r{opacity:0;animation:fadeIn .9s var(--ease) .9s forwards}
-.t-wrap{position:relative}
-.t-glow{position:absolute;inset:-2px;border-radius:14px;background:conic-gradient(from 0deg,var(--green),var(--cyan),var(--violet),var(--green));animation:rotGlow 4s linear infinite;opacity:.3;filter:blur(6px)}
-@keyframes rotGlow{to{transform:rotate(360deg)}}
-.t-inner{position:relative;z-index:1;background:#040710;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6)}
-.t-hdr{background:#080e1c;padding:.65rem 1rem;display:flex;align-items:center;gap:.45rem;border-bottom:1px solid var(--border)}
-.tdot{width:12px;height:12px;border-radius:50%}
-.tdot.r{background:#ff5f57}.tdot.y{background:#ffbd2e}.tdot.g{background:#28c940}
-.ttitle{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-left:.5rem}
-.t-body{padding:1.4rem 1.6rem;font-family:var(--mono);font-size:.82rem;line-height:1.95;min-height:330px;position:relative}
-/* scanlines */
-.t-body::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.06) 3px,rgba(0,0,0,.06) 4px);pointer-events:none;z-index:10}
-.tl{display:flex;align-items:baseline;gap:.5rem;opacity:0;transition:opacity .15s}
-.tl.sh{opacity:1}
-.tp{color:var(--green);flex-shrink:0}
-.tc{color:var(--cyan)}
-.to{color:var(--muted);padding-left:.6rem;display:block;width:100%}
-.to.hi{color:var(--text)}.to.gr{color:var(--green)}.to.vi{color:var(--violet)}.to.cy{color:var(--cyan)}
-.tcur{display:inline-block;width:8px;height:14px;background:var(--green);vertical-align:middle;animation:blink .8s step-end infinite}
-/* crt flicker */
-.t-inner{animation:crt 9s ease-in-out infinite}
-@keyframes crt{0%,100%{opacity:1}91%{opacity:.99}92%{opacity:.94}93.5%{opacity:.99}95%{opacity:.96}96%{opacity:1}}
-
-/* scroll hint */
-.sc-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;opacity:0;animation:fadeIn 1s ease 1.7s forwards}
-.sc-hint span{font-family:var(--mono);font-size:.6rem;color:var(--muted);letter-spacing:.2em}
-.sc-line{width:1px;height:50px;background:linear-gradient(to bottom,var(--green),transparent);animation:scl 2s ease-in-out infinite}
-@keyframes scl{0%{transform:scaleY(0);transform-origin:top;opacity:1}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom;opacity:0}}
-
-/* ── SECTION BASE ── */
-section{padding:7rem 5%}
-.si{max-width:1100px;margin:0 auto}
-.sl{font-family:var(--mono);font-size:.75rem;color:var(--green);letter-spacing:.25em;text-transform:uppercase;margin-bottom:.65rem}
-.st{font-family:var(--disp);font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:700;letter-spacing:-.025em;line-height:1.1;margin-bottom:.8rem}
-.st span{background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.sdiv{width:52px;height:3px;background:linear-gradient(90deg,var(--green),var(--cyan));border-radius:2px;margin-bottom:3.5rem}
-/* scramble */
-.scramble{display:inline}
-
-/* reveal */
-.rv,.rvl,.rvr{opacity:0;transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.rv{transform:translateY(32px)}.rvl{transform:translateX(-32px)}.rvr{transform:translateX(32px)}
-.rv.on,.rvl.on,.rvr.on{opacity:1;transform:none}
-
-/* ── ABOUT ── */
-#about{background:var(--bg1)}
-.abg{display:grid;grid-template-columns:1fr 1.45fr;gap:5rem;align-items:center}
-.pbox{position:relative;max-width:340px}
-.pbox img{width:100%;border-radius:10px;display:block;position:relative;z-index:1;filter:grayscale(15%) contrast(105%);transition:filter .4s}
-.pbox:hover img{filter:none}
-/* holographic shimmer */
-.pbox::after{content:'';position:absolute;inset:0;z-index:2;border-radius:10px;background:linear-gradient(105deg,transparent 30%,rgba(0,255,136,.08) 50%,rgba(0,212,255,.05) 60%,transparent 70%);background-size:200% 200%;animation:shimmer 4s ease infinite;pointer-events:none}
-@keyframes shimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-.pfr{position:absolute;top:16px;left:16px;right:-16px;bottom:-16px;border:2px solid var(--green);border-radius:10px;z-index:0;transition:all .3s var(--ease)}
-.pbox:hover .pfr{top:8px;left:8px;box-shadow:0 0 30px rgba(0,255,136,.2)}
-.pbadge{position:absolute;bottom:-18px;right:-18px;z-index:3;background:var(--bg3);border:1px solid var(--border2);border-radius:10px;padding:.7rem 1rem;text-align:center;backdrop-filter:blur(10px)}
-.pbnum{font-family:var(--disp);font-size:1.5rem;font-weight:700;color:var(--green);display:block;line-height:1}
-.pblbl{font-family:var(--mono);font-size:.6rem;color:var(--muted);letter-spacing:.1em}
-.about-p{color:var(--muted);line-height:1.95;margin-bottom:1.4rem;font-size:1rem}
-.about-p strong{color:var(--text);font-weight:600}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
-.tag{font-family:var(--mono);font-size:.7rem;padding:.28rem .7rem;background:rgba(0,255,136,.06);border:1px solid rgba(0,255,136,.16);color:var(--green);border-radius:4px;transition:all .25s;cursor:default}
-.tag:hover{background:rgba(0,255,136,.13);box-shadow:0 0 12px rgba(0,255,136,.15);transform:translateY(-2px)}
-
-/* ── SKILLS ── */
-#skills{background:var(--bg2)}
-.rings-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.ring-card{background:var(--bg3);border:1px solid var(--border);border-radius:14px;padding:2rem 1.5rem;text-align:center;transition:all .35s var(--ease);position:relative;overflow:hidden}
-.ring-card::before{content:'';position:absolute;inset:0;opacity:0;transition:opacity .35s;border-radius:14px}
-.ring-card.rc1::before{background:radial-gradient(circle at center,rgba(0,255,136,.05),transparent 70%)}
-.ring-card.rc2::before{background:radial-gradient(circle at center,rgba(0,212,255,.05),transparent 70%)}
-.ring-card.rc3::before{background:radial-gradient(circle at center,rgba(147,51,234,.05),transparent 70%)}
-.ring-card:hover{transform:translateY(-6px);border-color:rgba(0,255,136,.25)}
-.ring-card:hover::before{opacity:1}
-.rsvg{width:130px;height:130px;margin:0 auto .8rem}
-.ring-track{fill:none;stroke:var(--border);stroke-width:7}
-.ring-arc{fill:none;stroke-width:7;stroke-linecap:round;stroke-dashoffset:var(--dash);transition:stroke-dashoffset 1.6s cubic-bezier(.25,.46,.45,.94)}
-.ring-arc.a1{stroke:url(#rg1)}.ring-arc.a2{stroke:url(#rg2)}.ring-arc.a3{stroke:url(#rg3)}
-.ring-arc.a4{stroke:url(#rg4)}.ring-arc.a5{stroke:url(#rg5)}.ring-arc.a6{stroke:url(#rg6)}
-.ring-pct{fill:var(--text);font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700}
-.ring-sub{fill:var(--muted);font-family:'JetBrains Mono',monospace;font-size:9px}
-.ring-name{font-family:var(--disp);font-size:.95rem;font-weight:600;color:var(--text);margin-bottom:.3rem}
-.ring-icon{font-size:1.3rem}
-
-/* ── SERVICES ── */
-#services{background:var(--bg1)}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.svc-card{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:2.25rem 1.8rem;position:relative;overflow:hidden;will-change:transform;transition:box-shadow .4s,border-color .4s;transform-style:preserve-3d}
-.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;opacity:0;transition:opacity .35s}
-.svc1::before{background:linear-gradient(90deg,var(--green),var(--cyan))}
-.svc2::before{background:linear-gradient(90deg,var(--cyan),var(--violet))}
-.svc3::before{background:linear-gradient(90deg,var(--violet),var(--pink))}
-.svc-card.hov::before{opacity:1}
-/* inner shine on tilt */
-.svc-shine{position:absolute;inset:0;border-radius:14px;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.04),transparent 60%)}
-.svc-card.hov .svc-shine{opacity:1}
-.svc-iw{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:1.4rem}
-.svc1 .svc-iw{background:rgba(0,255,136,.1)}.svc2 .svc-iw{background:rgba(0,212,255,.1)}.svc3 .svc-iw{background:rgba(147,51,234,.1)}
-.svc-title{font-family:var(--disp);font-size:1.18rem;font-weight:700;color:var(--text);margin-bottom:.8rem}
-.svc-desc{color:var(--muted);font-size:.94rem;line-height:1.85;margin-bottom:1.4rem}
-.svc-tags{display:flex;flex-wrap:wrap;gap:.4rem}
-.sv-tag{font-family:var(--mono);font-size:.68rem;padding:.2rem .55rem;border-radius:3px}
-.svc1 .sv-tag{background:rgba(0,255,136,.07);border:1px solid rgba(0,255,136,.18);color:var(--green)}
-.svc2 .sv-tag{background:rgba(0,212,255,.07);border:1px solid rgba(0,212,255,.18);color:var(--cyan)}
-.svc3 .sv-tag{background:rgba(147,51,234,.07);border:1px solid rgba(147,51,234,.2);color:#c084fc}
-
-/* ── CONTACT ── */
-#contact{background:var(--bg)}
-.ct-center{max-width:660px;margin:0 auto;text-align:center}
-.ct-desc{color:var(--muted);font-size:1.06rem;line-height:1.95;margin-bottom:2.6rem}
-.ct-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.9rem}
-.c-link{display:flex;align-items:center;gap:.5rem;padding:.78rem 1.45rem;background:var(--bg2);border:1px solid var(--border2);border-radius:10px;color:var(--text);text-decoration:none;font-size:.875rem;font-weight:500;transition:all .3s var(--ease)}
-.c-link:hover{border-color:var(--green);color:var(--green);box-shadow:0 0 28px rgba(0,255,136,.12);transform:translateY(-4px)}
-.c-note{margin-top:1.8rem;font-family:var(--mono);font-size:.75rem;color:var(--muted)}
-.c-note span{color:var(--green)}
-
-/* ── FOOTER ── */
-footer{border-top:1px solid var(--border);padding:1.6rem 5%}
-.fi{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.ft{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
-.ft span{color:var(--green)}
-
-/* ── KEYFRAMES ── */
-@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-
-/* ── RESPONSIVE ── */
-@media(max-width:960px){
-  .hero-in{grid-template-columns:1fr}.hero-r{display:none}
-  .abg{grid-template-columns:1fr}.pbox{max-width:280px}
-  .rings-grid{grid-template-columns:repeat(2,1fr)}
-  .svc-grid{grid-template-columns:1fr}
-  .nav-ul{display:none}.ham{display:flex}
-}
-@media(max-width:600px){
-  section{padding:5rem 6%}.h-name{font-size:2.5rem}
-  .rings-grid{grid-template-columns:1fr}
-  .fi{flex-direction:column;text-align:center}
-  body{cursor:auto}.cur-dot,.cur-ring{display:none}
-}
-</style>
-<!-- ===== WORLD-CLASS SEO FOR "PARSA" ===== -->
-<meta name="title" content="Parsa Dehghan Manshadi | #1 Ethical Hacker & Python Developer from Iran">
-<meta name="description" content="Parsa Dehghan Manshadi — Iran's leading ethical hacker, Python developer, and cybersecurity expert. Expert in penetration testing, Kali Linux, Django, CCNA networking. Winner of multiple CTF competitions. Security researcher specializing in vulnerability assessment and web application hacking.">
-<meta name="keywords" content="Parsa, Parsa Dehghan, Parsa Dehghan Manshadi, parsadehghanmanshadi, ethical hacker, ethical hacker Iran, python developer, python developer Iran, cybersecurity expert, penetration testing, kali linux, CCNA, django developer, CTF, security researcher, network engineer, web security, hacker portfolio, Iran security">
-<meta name="author" content="Parsa Dehghan Manshadi">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="language" content="English">
-<meta name="revisit-after" content="7 days">
-<meta name="subject" content="Ethical Hacking, Cybersecurity, Python Development, Network Engineering">
-<meta name="theme-color" content="#00ff88">
-<link rel="canonical" href="https://parsadehghanmanshadi.github.io/">
-<link rel="alternate" hreflang="en" href="https://parsadehghanmanshadi.github.io/">
-
-<!-- === OPEN GRAPH === -->
-<meta property="og:type" content="profile">
-<meta property="og:url" content="https://parsadehghanmanshadi.github.io/">
-<meta property="og:title" content="Parsa Dehghan Manshadi | Ethical Hacker & Python Developer">
-<meta property="og:description" content="Iran's leading ethical hacker and Python developer specializing in cybersecurity and penetration testing.">
-<meta property="og:image" content="https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg">
-<meta property="og:image:secure_url" content="https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="1200">
-<meta property="og:image:alt" content="Parsa Dehghan Manshadi - Ethical Hacker and Python Developer">
-<meta property="og:site_name" content="Parsa Dehghan Manshadi Portfolio">
-<meta property="og:locale" content="en_US">
-<meta property="profile:first_name" content="Parsa">
-<meta property="profile:last_name" content="Dehghan Manshadi">
-
-<!-- === TWITTER CARD === -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://parsadehghanmanshadi.github.io/">
-<meta name="twitter:title" content="Parsa Dehghan Manshadi | Ethical Hacker & Python Developer">
-<meta name="twitter:description" content="Ethical hacker, Python developer, and cybersecurity expert from Iran.">
-<meta name="twitter:image" content="https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg">
-
-<!-- === SCHEMA.ORG STRUCTURED DATA === -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Parsa Dehghan Manshadi",
-  "alternateName": ["Parsa", "parsadehghanmanshadi"],
-  "url": "https://parsadehghanmanshadi.github.io",
-  "image": "https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg",
-  "description": "Ethical hacker, Python developer, and cybersecurity expert specializing in penetration testing and network security",
-  "sameAs": ["https://github.com/parsadehghanmanshadi", "https://linkedin.com/in/parsadehghanmanshadi"],
-  "jobTitle": ["Ethical Hacker", "Python Developer", "Network Engineer"],
-  "email": "parsadehghanmanshadidev@gmail.com",
-  "nationality": {"@type": "Country", "name": "Iran"}
-}
-</script>
-
-<!-- === BREADCRUMB SCHEMA === -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://parsadehghanmanshadi.github.io/"},
-    {"@type": "ListItem", "position": 2, "name": "About", "item": "https://parsadehghanmanshadi.github.io/#about"},
-    {"@type": "ListItem", "position": 3, "name": "Skills", "item": "https://parsadehghanmanshadi.github.io/#skills"},
-    {"@type": "ListItem", "position": 4, "name": "Services", "item": "https://parsadehghanmanshadi.github.io/#services"},
-    {"@type": "ListItem", "position": 5, "name": "Contact", "item": "https://parsadehghanmanshadi.github.io/#contact"}
-  ]
-}
-</script>
-
-</head>
-<body>
-
-<!-- CURSOR -->
-<div class="cur-dot" id="cd"></div>
-<div class="cur-ring" id="cr"></div>
-
-<!-- LOADER -->
-<div id="loader">
-  <div class="ld-logo">parsa.dev</div>
-  <div class="ld-track"><div class="ld-fill" id="ldf"></div></div>
-  <div class="ld-pct" id="ldp">0%</div>
-  <div class="ld-status" id="lds">initializing...</div>
-</div>
-
-<!-- NAV -->
-<nav id="nav" role="navigation" aria-label="Main navigation">
-  <a href="#home" class="nav-logo"><span class="bk">[</span>parsa<span class="dim">.dev</span><span class="bk">]</span></a>
-  <ul class="nav-ul" id="nul">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#services">Work</a></li>
-    <li><a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener">GitHub</a></li>
-    <li><a href="#contact" class="nav-cta">Contact</a></li>
-  </ul>
-  <button class="ham" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
-</nav>
-<div class="mob-nav" id="mob">
-  <a href="#home" onclick="closeMob()">Home</a>
-  <a href="#about" onclick="closeMob()">About</a>
-  <a href="#skills" onclick="closeMob()">Skills</a>
-  <a href="#services" onclick="closeMob()">Work</a>
-  <a href="#contact" onclick="closeMob()">Contact</a>
-</div>
-
-<!-- HERO -->
-<section id="home" class="hero" aria-label="Hero section - Parsa Dehghan Manshadi">
-  <canvas id="mc"></canvas>
-  <div class="orb ob1"></div><div class="orb ob2"></div><div class="orb ob3"></div>
-  <div class="hero-in">
-    <div class="hero-l">
-      <p class="h-eye">// hello, world 👋 — I'm</p>
-      <h1 class="h-name">
-        <span class="h-n1">Parsa Dehghan</span>
-        <span class="h-n2 glitch" data-text="Manshadi">Manshadi</span>
-      </h1>
-      <p class="h-role"><span id="typed"></span><span class="h-caret"></span></p>
-      <p class="h-desc">A high school student passionate about <strong>cybersecurity</strong>, <strong>Python development</strong>, and <strong>computer networking</strong>. I build secure systems, automate the mundane, and understand the internet at the packet level.</p>
-      <div class="h-btns">
-        <a href="#services" class="btn btn-g mag" id="btn1">Explore My Work →</a>
-        <a href="#contact"  class="btn btn-gh mag">Get In Touch</a>
-      </div>
-    </div>
-    <div class="hero-r">
-      <div class="t-wrap">
-        <div class="t-glow"></div>
-        <div class="t-inner">
-          <div class="t-hdr"><div class="tdot r"></div><div class="tdot y"></div><div class="tdot g"></div><span class="ttitle">parsa@kali: ~/security</span></div>
-          <div class="t-body" id="tb"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="sc-hint"><span>SCROLL</span><div class="sc-line"></div></div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" aria-label="About Parsa Dehghan Manshadi">
-  <div class="si">
-    <div class="abg">
-      <div class="rvl">
-        <div class="pbox">
-          <img src="parsa-dehghan-manshadi.jpg" alt="Parsa Dehghan Manshadi">
-          <div class="pfr"></div>
-          <div class="pbadge"><span class="pbnum">3+</span><span class="pblbl">YRS LEARNING</span></div>
-        </div>
-      </div>
-      <div class="rvr">
-        <p class="sl">// 01. about me</p>
-        <h2 class="st"><span class="scramble" data-orig="About Myself">About Myself</span></h2>
-        <div class="sdiv"></div>
-        <p class="about-p">I'm <strong>Parsa Dehghan Manshadi</strong> — a high school student with a deep passion for how technology works at its core. I've been building in cybersecurity and programming since I discovered how fascinating the digital world truly is.</p>
-        <p class="about-p">My focus spans <strong>ethical hacking</strong>, <strong>Django web development</strong>, and <strong>CCNA-level networking</strong>. I believe in learning by doing — every CTF challenge, Python script, and Mikrotik config teaches me something new.</p>
-        <p class="about-p">When I'm not writing code or analyzing network packets, I'm reading about emerging threats, exploring new vulnerabilities, and pushing to make systems more resilient.</p>
-        <div class="tags">
-          <span class="tag">Ethical Hacking</span><span class="tag">Python</span><span class="tag">Django</span>
-          <span class="tag">CCNA</span><span class="tag">Networking</span><span class="tag">Mikrotik</span>
-          <span class="tag">Kali Linux</span><span class="tag">CTF</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" aria-label="Parsa Dehghan Manshadi Skills">
-  <div class="si">
-    <div class="rv">
-      <p class="sl">// 02. skill set</p>
-      <h2 class="st"><span class="scramble" data-orig="Technical Expertise">Technical Expertise</span></h2>
-      <div class="sdiv"></div>
-    </div>
-    <div class="rings-grid">
-
-      <!-- Gradients defs shared across all SVGs -->
-      <div class="ring-card rc1 rv">
-        <svg class="rsvg" viewBox="0 0 130 130">
-          <defs>
-            <linearGradient id="rg1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00ff88"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient>
-            <linearGradient id="rg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#9333ea"/></linearGradient>
-            <linearGradient id="rg3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#9333ea"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
-            <linearGradient id="rg4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00ff88"/><stop offset="100%" stop-color="#fbbf24"/></linearGradient>
-            <linearGradient id="rg5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f472b6"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient>
-            <linearGradient id="rg6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#00ff88"/></linearGradient>
-          </defs>
-          <circle class="ring-track" cx="65" cy="65" r="56"/>
-          <circle class="ring-arc a1" cx="65" cy="65" r="56" stroke-dasharray="351.9" data-pct="85" transform="rotate(-90 65 65)"/>
-          <text class="ring-pct" x="65" y="60" text-anchor="middle" dominant-baseline="middle">85%</text>
-          <text class="ring-sub" x="65" y="76" text-anchor="middle">CYBERSEC</text>
-        </svg>
-        <div class="ring-name">Cybersecurity</div><div class="ring-icon">🛡️</div>
-      </div>
-
-      <div class="ring-card rc2 rv">
-        <svg class="rsvg" viewBox="0 0 130 130">
-          <circle class="ring-track" cx="65" cy="65" r="56"/>
-          <circle class="ring-arc a2" cx="65" cy="65" r="56" stroke-dasharray="351.9" data-pct="80" transform="rotate(-90 65 65)"/>
-          <text class="ring-pct" x="65" y="60" text-anchor="middle" dominant-baseline="middle">80%</text>
-          <text class="ring-sub" x="65" y="76" text-anchor="middle">PYTHON</text>
-        </svg>
-        <div class="ring-name">Python Dev</div><div class="ring-icon">🐍</div>
-      </div>
-
-      <div class="ring-card rc3 rv">
-        <svg class="rsvg" viewBox="0 0 130 130">
-          <circle class="ring-track" cx="65" cy="65" r="56"/>
-          <circle class="ring-arc a3" cx="65" cy="65" r="56" stroke-dasharray="351.9" data-pct="78" transform="rotate(-90 65 65)"/>
-          <text class="ring-pct" x="65" y="60" text-anchor="middle" dominant-baseline="middle">78%</text>
-          <text class="ring-sub" x="65" y="76" text-anchor="middle">NETWORK</text>
-        </svg>
-        <div class="ring-name">Networking</div><div class="ring-icon">🌐</div>
-      </div>
-
-      <div class="ring-card rc1 rv">
-        <svg class="rsvg" viewBox="0 0 130 130">
-          <circle class="ring-track" cx="65" cy="65" r="56"/>
-          <circle class="ring-arc a4" cx="65" cy="65" r="56" stroke-dasharray="351.9" data-pct="72" transform="rotate(-90 65 65)"/>
-          <text class="ring-pct" x="65" y="60" text-anchor="middle" dominant-baseline="middle">72%</text>
-          <text class="ring-sub" x="65" y="76" text-anchor="middle">DJANGO</text>
-        </svg>
-        <div class="ring-name">Django</div><div class="ring-icon">🌿</div>
-      </div>
-
-      <div class="ring-card rc2 rv">
-        <svg class="rsvg" viewBox="0 0 130 130">
-          <circle class="ring-track" cx="65" cy="65" r="56"/>
-          <circle class="ring-arc a5" cx="65" cy="65" r="56" stroke-dasharray="351.9" data-pct="80" transform="rotate(-90 65 65)"/>
-          <text class="ring-pct" x="65" y="60" text-anchor="middle" dominant-baseline="middle">80%</text>
-          <text class="ring-sub" x="65" y="76" text-anchor="middle">HACKING</text>
-        </svg>
-        <div class="ring-name">Ethical Hacking</div><div class="ring-icon">🔴</div>
-      </div>
-
-      <div class="ring-card rc3 rv">
-        <svg class="rsvg" viewBox="0 0 130 130">
-          <circle class="ring-track" cx="65" cy="65" r="56"/>
-          <circle class="ring-arc a6" cx="65" cy="65" r="56" stroke-dasharray="351.9" data-pct="75" transform="rotate(-90 65 65)"/>
-          <text class="ring-pct" x="65" y="60" text-anchor="middle" dominant-baseline="middle">75%</text>
-          <text class="ring-sub" x="65" y="76" text-anchor="middle">LINUX</text>
-        </svg>
-        <div class="ring-name">Linux & Mikrotik</div><div class="ring-icon">🐧</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services" aria-label="Parsa Dehghan Manshadi Services">
-  <div class="si">
-    <div class="rv">
-      <p class="sl">// 03. what i do</p>
-      <h2 class="st"><span class="scramble" data-orig="Areas of Focus">Areas of Focus</span></h2>
-      <div class="sdiv"></div>
-    </div>
-    <div class="svc-grid">
-      <div class="svc-card svc1 rv">
-        <div class="svc-shine"></div>
-        <div class="svc-iw">🛡️</div>
-        <h3 class="svc-title">Ethical Hacking</h3>
-        <p class="svc-desc">Exploring vulnerabilities, conducting penetration tests, and understanding attack vectors to build more secure systems. Passionate about CTFs and real-world security research.</p>
-        <div class="svc-tags"><span class="sv-tag">Kali Linux</span><span class="sv-tag">Nmap</span><span class="sv-tag">Burp Suite</span><span class="sv-tag">Metasploit</span><span class="sv-tag">CTF</span></div>
-      </div>
-      <div class="svc-card svc2 rv">
-        <div class="svc-shine"></div>
-        <div class="svc-iw">🐍</div>
-        <h3 class="svc-title">Python & Django</h3>
-        <p class="svc-desc">Building automation scripts, security tools, and full-stack web applications using Python and Django. Clean architecture, REST APIs, and security-first development.</p>
-        <div class="svc-tags"><span class="sv-tag">Python</span><span class="sv-tag">Django</span><span class="sv-tag">REST APIs</span><span class="sv-tag">Automation</span><span class="sv-tag">Scripting</span></div>
-      </div>
-      <div class="svc-card svc3 rv">
-        <div class="svc-shine"></div>
-        <div class="svc-iw">🌐</div>
-        <h3 class="svc-title">Network Engineering</h3>
-        <p class="svc-desc">Designing and configuring network topologies, studying CCNA-level concepts, and working with Mikrotik routers. Building robust, secure networks from ground up.</p>
-        <div class="svc-tags"><span class="sv-tag">CCNA</span><span class="sv-tag">Mikrotik</span><span class="sv-tag">TCP/IP</span><span class="sv-tag">Routing</span><span class="sv-tag">Firewalls</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" aria-label="Contact Parsa Dehghan Manshadi">
-  <div class="si">
-    <div class="ct-center rv">
-      <p class="sl">// 04. contact</p>
-      <h2 class="st"><span class="scramble" data-orig="Let's Connect">Let's Connect</span></h2>
-      <div class="sdiv" style="margin:0 auto 2rem"></div>
-      <p class="ct-desc">I'm always open to discussing cybersecurity projects, Python development, networking challenges, or just a great conversation about tech. Let's build something together.</p>
-      <div class="ct-links">
-        <a href="mailto:parsadehghanmanshadidev@gmail.com" class="c-link">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>Email Me
-        </a>
-        <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener" class="c-link">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub
-        </a>
-        <a href="https://linkedin.com/in/parsadehghanmanshadi" target="_blank" rel="noopener" class="c-link">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn
-        </a>
-      </div>
-      <p class="c-note">Open to collaborations &amp; cybersecurity talks <span>💻</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="fi">
-    <p class="ft">Designed &amp; Built by <span>Parsa Dehghan Manshadi</span></p>
-    <p class="ft">© 2025 — Coded with <span>♥</span> &amp; Python</p>
-  </div>
-</footer>
-
-<script>
-/* ── CURSOR ────────────────────────────────── */
-const cd = document.getElementById('cd'), cr = document.getElementById('cr');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
-(function tick(){
-  rx+=(mx-rx)*.1; ry+=(my-ry)*.1;
-  cd.style.left=mx+'px'; cd.style.top=my+'px';
-  cr.style.left=rx+'px'; cr.style.top=ry+'px';
-  requestAnimationFrame(tick);
-})();
-document.addEventListener('mousedown',()=>{cd.classList.add('click')});
-document.addEventListener('mouseup',()=>{cd.classList.remove('click')});
-document.querySelectorAll('a,button,.ring-card,.tech-card,.svc-card,.tag').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{cd.classList.add('hover');cr.classList.add('hover')});
-  el.addEventListener('mouseleave',()=>{cd.classList.remove('hover');cr.classList.remove('hover')});
-});
-
-/* ── LOADER ────────────────────────────────── */
-const ldf=document.getElementById('ldf'),ldp=document.getElementById('ldp'),lds=document.getElementById('lds');
-const msgs=['initializing...','loading assets...','compiling shaders...','ready.'];
-let pct=0,mi=0;
-const lt=setInterval(()=>{
-  pct=Math.min(pct+Math.random()*8+2,99);
-  ldf.style.width=pct+'%';ldp.textContent=Math.floor(pct)+'%';
-  if(mi<msgs.length-1&&pct>mi*30){lds.textContent=msgs[mi++]}
-},80);
-window.addEventListener('load',()=>{
-  clearInterval(lt);ldf.style.width='100%';ldp.textContent='100%';lds.textContent='ready.';
-  setTimeout(()=>document.getElementById('loader').classList.add('out'),500);
-});
-setTimeout(()=>document.getElementById('loader').classList.add('out'),2400);
-
-/* ── MATRIX CANVAS ─────────────────────────── */
-const mc=document.getElementById('mc'),ctx=mc.getContext('2d');
-const CH='アイウエオカキクケコ0123456789ABCDEF!@#$%^&*<>?01';
-const FS=13;let cols,drops;
-function szMc(){
-  mc.width=innerWidth;mc.height=innerHeight;
-  cols=Math.floor(mc.width/FS);
-  drops=Array.from({length:cols},()=>Math.random()*-60);
-}
-szMc();window.addEventListener('resize',szMc);
-setInterval(()=>{
-  ctx.fillStyle='rgba(6,9,15,.04)';ctx.fillRect(0,0,mc.width,mc.height);
-  ctx.font=FS+'px "JetBrains Mono",monospace';
-  for(let i=0;i<cols;i++){
-    const bright=Math.random()>.95;
-    ctx.fillStyle=bright?'#ffffff':'#00ff88';
-    ctx.globalAlpha=bright?.9:.4+Math.random()*.3;
-    ctx.fillText(CH[Math.floor(Math.random()*CH.length)],i*FS,drops[i]*FS);
-    ctx.globalAlpha=1;
-    if(drops[i]*FS>mc.height&&Math.random()>.97)drops[i]=0;
-    drops[i]++;
+  <!-- Structured Data: Schema.org Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Parsa Dehghan Manshadi",
+    "alternateName": ["PARSA.DEV", "parsadehghanmanshadi", "Parsa Dehghan"],
+    "url": "https://parsadehghanmanshadi.github.io/",
+    "image": "https://parsadehghanmanshadi.github.io/parsa-dehghan-manshadi.jpg",
+    "description": "Computer Engineering student at the University of Yazd, Python developer, and technology enthusiast with 5+ years of technical learning.",
+    "jobTitle": ["Computer Engineering Student", "Python Developer", "Software Development Enthusiast"],
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Yazd",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Yazd",
+        "addressCountry": "Iran"
+      }
+    },
+    "sameAs": [
+      "https://github.com/parsadehghanmanshadi",
+      "https://linkedin.com/in/parsadehghanmanshadi"
+    ],
+    "email": "parsadehghanmanshadidev@gmail.com",
+    "knowsAbout": [
+      "Python",
+      "Django",
+      "REST APIs",
+      "Automation Scripting",
+      "Software Development",
+      "Computer Engineering",
+      "Algorithms",
+      "Linux",
+      "MikroTik",
+      "TCP/IP",
+      "Computer Networking"
+    ]
   }
-},55);
+  </script>
 
-/* ── FLOATING CODE ─────────────────────────── */
-const fcodes=['def hack():','nmap -sV','import django','CCNA 200-301','0x0041 ^= 0xff','#!/bin/bash','ssh root@target','python3 exploit.py','SELECT * FROM','ifconfig eth0'];
-const hero=document.querySelector('.hero');
-fcodes.forEach((c,i)=>{
-  const el=document.createElement('div');
-  el.className='fc';el.textContent=c;
-  el.style.left=(8+Math.random()*82)+'%';
-  el.style.animationDelay=(Math.random()*8)+'s';
-  el.style.animationDuration=(9+Math.random()*7)+'s';
-  hero.appendChild(el);
-});
-
-/* ── TYPEWRITER ────────────────────────────── */
-const ROLES=['Ethical Hacker','Python Developer','Network Engineer','Django Developer','Security Researcher'];
-let ri=0,ci=0,del=false;
-const typed=document.getElementById('typed');
-function type(){
-  const cur=ROLES[ri];
-  typed.textContent=del?cur.slice(0,--ci):cur.slice(0,++ci);
-  let s=del?50:90;
-  if(!del&&ci===cur.length){s=2000;del=true}
-  else if(del&&ci===0){del=false;ri=(ri+1)%ROLES.length;s=300}
-  setTimeout(type,s);
-}
-setTimeout(type,1700);
-
-/* ── TERMINAL ──────────────────────────────── */
-const TL=[
-  {k:'cmd',v:'whoami'},
-  {k:'out',v:'parsa — ethical hacker & python dev 🇮🇷',hi:true},
-  {k:'cmd',v:'uname -a'},
-  {k:'out',v:'Linux kali 6.1.0-kali9-amd64 x86_64 GNU/Linux',hi:true},
-  {k:'cmd',v:'cat /etc/skills'},
-  {k:'out',v:'Python · Django · Network Eng · CCNA · CTF',hi:true},
-  {k:'cmd',v:'nmap -sV --script vuln 192.168.1.1'},
-  {k:'out',v:'Starting Nmap 7.94 ( https://nmap.org )'},
-  {k:'out',v:'PORT    STATE  SERVICE  VERSION'},
-  {k:'out',v:'22/tcp  open   ssh      OpenSSH 9.3',hi:true},
-  {k:'out',v:'80/tcp  open   http     nginx 1.25',hi:true},
-  {k:'out',v:'443/tcp open   https    TLS 1.3',hi:true},
-  {k:'cmd',v:'python3 -c "import this"'},
-  {k:'out',v:'Beautiful is better than ugly.',gr:true},
-  {k:'out',v:'Explicit is better than implicit.',gr:true},
-  {k:'cmd',v:'echo "Ready to secure the world 🛡️"'},
-  {k:'out',v:'Ready to secure the world 🛡️',vi:true},
-];
-const tb=document.getElementById('tb');let tli=0;
-function nxtLine(){
-  if(tli>=TL.length){
-    const e=document.createElement('div');
-    e.style.cssText='display:flex;align-items:center;gap:.5rem;margin-top:2px';
-    e.innerHTML='<span class="tp">›</span><span class="tcur"></span>';
-    tb.appendChild(e);return;
+  <!-- Structured Data: Schema.org BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://parsadehghanmanshadi.github.io/#home" },
+      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://parsadehghanmanshadi.github.io/#about" },
+      { "@type": "ListItem", "position": 3, "name": "Education", "item": "https://parsadehghanmanshadi.github.io/#education" },
+      { "@type": "ListItem", "position": 4, "name": "Experience", "item": "https://parsadehghanmanshadi.github.io/#experience" },
+      { "@type": "ListItem", "position": 5, "name": "Skills", "item": "https://parsadehghanmanshadi.github.io/#skills" },
+      { "@type": "ListItem", "position": 6, "name": "Projects", "item": "https://parsadehghanmanshadi.github.io/#projects" },
+      { "@type": "ListItem", "position": 7, "name": "Certifications", "item": "https://parsadehghanmanshadi.github.io/#certifications" },
+      { "@type": "ListItem", "position": 8, "name": "Contact", "item": "https://parsadehghanmanshadi.github.io/#contact" }
+    ]
   }
-  const l=TL[tli++];
-  const e=document.createElement('div');
-  e.classList.add('tl');
-  if(l.k==='cmd'){
-    e.innerHTML='<span class="tp">›</span><span class="tc">'+l.v+'</span>';
-    e.style.cssText='display:flex;align-items:baseline;gap:.5rem';
-  } else {
-    const cls=l.gr?'gr':l.vi?'vi':l.hi?'hi':'';
-    e.innerHTML='<span class="to '+cls+'">'+l.v+'</span>';
-  }
-  tb.appendChild(e);tb.scrollTop=tb.scrollHeight;
-  requestAnimationFrame(()=>e.classList.add('sh'));
-  setTimeout(nxtLine,l.k==='cmd'?350:160);
-}
-setTimeout(nxtLine,1400);
+  </script>
 
-/* ── HERO MOUSE PARALLAX ───────────────────── */
-const hname=document.querySelector('.h-name'),hterm=document.querySelector('.hero-r');
-document.addEventListener('mousemove',e=>{
-  if(window.innerWidth<960)return;
-  const x=(e.clientX/innerWidth-.5)*2,y=(e.clientY/innerHeight-.5)*2;
-  hname.style.transform='translate('+(x*8)+'px,'+(y*6)+'px)';
-  if(hterm)hterm.style.transform='translate('+(-x*12)+'px,'+(-y*8)+'px)';
-});
+  <!-- Google Fonts: Inter & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-/* ── MAGNETIC BUTTONS ──────────────────────── */
-document.querySelectorAll('.mag').forEach(btn=>{
-  btn.addEventListener('mousemove',e=>{
-    const r=btn.getBoundingClientRect();
-    const x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;
-    btn.style.transform='translate('+(x*.25)+'px,'+(y*.25)+'px)';
-  });
-  btn.addEventListener('mouseleave',()=>{
-    btn.style.transform='';
-    btn.style.transition='transform .5s var(--spring)';
-    setTimeout(()=>btn.style.transition='',500);
-  });
-  btn.addEventListener('mouseenter',()=>{btn.style.transition='transform .1s ease'});
-});
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"Fira Code"', 'monospace'],
+          },
+          colors: {
+            bgPrimary: '#080B0A',
+            bgSecondary: '#101513',
+            bgCard: '#111916',
+            accentPrimary: '#00D9A5',
+            accentSecondary: '#00A88A',
+            textPrimary: '#F1F5F3',
+            textSecondary: '#929C97',
+          }
+        }
+      }
+    };
+  </script>
 
-/* ── 3D CARD TILT ──────────────────────────── */
-document.querySelectorAll('.svc-card').forEach(card=>{
-  const shine=card.querySelector('.svc-shine');
-  card.addEventListener('mouseenter',()=>card.classList.add('hov'));
-  card.addEventListener('mousemove',e=>{
-    const r=card.getBoundingClientRect();
-    const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-    const rx2=(y-.5)*14,ry2=(x-.5)*14;
-    card.style.transform='perspective(900px) rotateX('+(-rx2)+'deg) rotateY('+ry2+'deg) translateZ(18px)';
-    if(shine){shine.style.setProperty('--mx',(x*100)+'%');shine.style.setProperty('--my',(y*100)+'%')}
-  });
-  card.addEventListener('mouseleave',()=>{
-    card.classList.remove('hov');
-    card.style.transition='transform .55s var(--spring),box-shadow .4s,border-color .4s';
-    card.style.transform='';
-    setTimeout(()=>card.style.transition='box-shadow .4s,border-color .4s',600);
-  });
-  card.addEventListener('mouseenter',()=>{card.style.transition='box-shadow .4s,border-color .4s'});
-});
-
-/* ── SCRAMBLE TEXT ─────────────────────────── */
-const SCHARS='01アイウエオABCDEF!@#$?';
-function scramble(el){
-  const txt=el.dataset.orig||el.textContent;
-  let it=0,total=txt.length*6;
-  const tick=()=>{
-    el.textContent=txt.split('').map((c,i)=>{
-      if(c===' ')return ' ';
-      if(i<Math.floor(it/6))return c;
-      return SCHARS[Math.floor(Math.random()*SCHARS.length)];
-    }).join('');
-    it++;
-    if(it<=total)requestAnimationFrame(tick);
-    else el.textContent=txt;
-  };
-  requestAnimationFrame(tick);
-}
-
-/* ── SCROLL REVEAL ─────────────────────────── */
-const rvObs=new IntersectionObserver(entries=>{
-  entries.forEach((e,i)=>{
-    if(e.isIntersecting){
-      e.target.style.transitionDelay=(i%5)*.09+'s';
-      e.target.classList.add('on');
-      const sc=e.target.querySelector('.scramble');
-      if(sc)setTimeout(()=>scramble(sc),200);
-      rvObs.unobserve(e.target);
+  <style>
+    :root {
+      --bg-primary: #080B0A;
+      --bg-secondary: #101513;
+      --bg-card: #111916;
+      --accent-primary: #00D9A5;
+      --accent-secondary: #00A88A;
+      --text-primary: #F1F5F3;
+      --text-secondary: #929C97;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(0, 217, 165, 0.34);
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
     }
-  });
-},{threshold:.12});
-document.querySelectorAll('.rv,.rvl,.rvr').forEach(el=>rvObs.observe(el));
 
-/* ── SKILL RINGS ───────────────────────────── */
-const CIRC=2*Math.PI*56; // r=56 → 351.86
-const ringObs=new IntersectionObserver(entries=>{
-  if(entries[0].isIntersecting){
-    document.querySelectorAll('.ring-arc').forEach(arc=>{
-      const pct=parseInt(arc.dataset.pct);
-      const offset=CIRC*(1-pct/100);
-      arc.style.strokeDashoffset=offset+'';
-      arc.style.transition='stroke-dashoffset 1.7s cubic-bezier(.25,.46,.45,.94)';
-    });
-    ringObs.disconnect();
-  }
-},{threshold:.2});
-const rg=document.querySelector('.rings-grid');
-if(rg)ringObs.observe(rg);
-// init all rings to full dashoffset
-document.querySelectorAll('.ring-arc').forEach(a=>{a.style.strokeDashoffset=CIRC+''});
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-/* ── NAV SCROLL ────────────────────────────── */
-const nav2=document.getElementById('nav');
-const secs=document.querySelectorAll('section[id]');
-const nas=document.querySelectorAll('.nav-ul a');
-window.addEventListener('scroll',()=>{
-  nav2.classList.toggle('scrolled',scrollY>20);
-  let cur='';
-  secs.forEach(s=>{if(scrollY>=s.offsetTop-130)cur=s.id});
-  nas.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
-},{passive:true});
+    html {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', system-ui, sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
 
-/* ── HAMBURGER ─────────────────────────────── */
-const ham=document.getElementById('ham'),mob=document.getElementById('mob');
-ham.addEventListener('click',()=>{ham.classList.toggle('on');mob.classList.toggle('on')});
-function closeMob(){ham.classList.remove('on');mob.classList.remove('on')}
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
 
-/* ── REDUCED MOTION ────────────────────────── */
-if(matchMedia('(prefers-reduced-motion:reduce)').matches){
-  document.querySelectorAll('.rv,.rvl,.rvr').forEach(e=>e.classList.add('on'));
-  document.querySelectorAll('.ring-arc').forEach(a=>{
-    const pct=parseInt(a.dataset.pct);
-    a.style.transition='none';a.style.strokeDashoffset=CIRC*(1-pct/100)+'';
-  });
-}
-</script>
+    ::selection {
+      background: rgba(0, 217, 165, 0.24);
+      color: #F1F5F3;
+    }
+
+    /* Custom Minimal Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080B0A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1B2622;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #00D9A5;
+    }
+
+    /* Atmospheric Top Radial Lighting */
+    .ambient-top-light {
+      position: fixed;
+      top: -240px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 980px;
+      height: 500px;
+      background: radial-gradient(ellipse at center, rgba(0, 217, 165, 0.10) 0%, rgba(0, 168, 138, 0.04) 48%, transparent 74%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Sticky Adaptive Header */
+    .site-header {
+      background: rgba(8, 11, 10, 0.52);
+      border-bottom: 1px solid transparent;
+      transition: background-color 0.35s ease, border-color 0.35s ease, backdrop-filter 0.35s ease;
+    }
+    .site-header.is-scrolled {
+      background: rgba(8, 11, 10, 0.86);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    /* Navigation Link Underline Indicator */
+    .nav-link {
+      position: relative;
+      color: var(--text-secondary);
+      transition: color 0.25s ease;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--text-primary);
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -6px;
+      height: 2px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #00D9A5, #00A88A);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.3s var(--ease-out-expo);
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      transform: scaleX(1);
+    }
+
+    /* Engineering Card Surface + Cursor Spotlight */
+    .eng-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(17, 25, 22, 0.92) 0%, rgba(13, 19, 17, 0.96) 100%);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: transform 0.35s var(--ease-out-expo), border-color 0.35s ease, box-shadow 0.35s ease;
+      overflow: hidden;
+    }
+
+    .eng-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: radial-gradient(
+        400px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(0, 217, 165, 0.32),
+        rgba(0, 168, 138, 0.10) 45%,
+        transparent 72%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .eng-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(0, 217, 165, 0.055),
+        transparent 68%
+      );
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .eng-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 217, 165, 0.28);
+      box-shadow: 0 22px 46px -20px rgba(0, 0, 0, 0.8), 0 0 28px -12px rgba(0, 217, 165, 0.16);
+    }
+
+    .eng-card:hover::before,
+    .eng-card:hover::after {
+      opacity: 1;
+    }
+
+    /* Buttons */
+    .btn-emerald {
+      background: linear-gradient(135deg, #00D9A5 0%, #00A88A 100%);
+      color: #04140F;
+      font-weight: 600;
+      box-shadow: 0 0 0 1px rgba(0, 217, 165, 0.4), 0 12px 28px -8px rgba(0, 217, 165, 0.42);
+      transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease, filter 0.3s ease;
+    }
+    .btn-emerald:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 0 0 1px rgba(0, 217, 165, 0.7), 0 16px 36px -8px rgba(0, 217, 165, 0.56);
+    }
+
+    .btn-outline {
+      background: rgba(17, 25, 22, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      color: #F1F5F3;
+      transition: transform 0.3s var(--ease-out-expo), border-color 0.3s ease, background-color 0.3s ease;
+    }
+    .btn-outline:hover {
+      transform: translateY(-2px);
+      background: rgba(24, 35, 31, 0.9);
+      border-color: rgba(0, 217, 165, 0.42);
+    }
+
+    /* Gradient Text */
+    .headline-gradient {
+      background: linear-gradient(135deg, #F1F5F3 18%, #9BF4DC 62%, #00D9A5 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s var(--ease-out-expo), transform 0.7s var(--ease-out-expo);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle Pulse Indicator */
+    @keyframes emeraldPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(0, 217, 165, 0.55); }
+      50% { box-shadow: 0 0 0 6px rgba(0, 217, 165, 0); }
+    }
+    .pulse-dot {
+      animation: emeraldPulse 2.5s infinite;
+    }
+
+    /* Toast Feedback */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 100;
+      transform: translateY(130%);
+      opacity: 0;
+      transition: transform 0.35s var(--ease-out-expo), opacity 0.3s ease;
+    }
+    #toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .pulse-dot {
+        animation: none !important;
+      }
+      .eng-card, .btn-emerald, .btn-outline {
+        transition: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-bgPrimary text-textPrimary font-sans">
+
+  <!-- Atmospheric Lighting & Interactive Grid Canvas -->
+  <div class="ambient-top-light" aria-hidden="true"></div>
+  <canvas id="bg-canvas" class="fixed inset-0 z-0 h-full w-full pointer-events-none" aria-hidden="true"></canvas>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="flex items-center gap-2.5 rounded-xl border border-accentPrimary/35 bg-bgCard/95 px-4 py-3 text-xs font-medium text-textPrimary shadow-2xl backdrop-blur-md">
+    <svg class="h-4 w-4 text-accentPrimary shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+      <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+    </svg>
+    <span id="toast-text">Copied to clipboard</span>
+  </div>
+
+  <!-- 1. STICKY NAVIGATION BAR -->
+  <header id="site-header" class="site-header sticky top-0 z-50">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8" aria-label="Primary Navigation">
+      <!-- Brand Logo -->
+      <a href="#home" class="group flex items-center gap-2 font-mono text-sm font-semibold tracking-tight text-textPrimary focus:outline-none focus-visible:ring-2 focus-visible:ring-accentPrimary rounded-lg px-1 py-0.5">
+        <span class="text-accentPrimary">[</span><span>parsa.dev</span><span class="text-accentPrimary">]</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="hidden lg:flex items-center gap-6 text-xs font-medium tracking-wide">
+        <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-nav="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-nav="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-nav="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-nav="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-nav="certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+      </ul>
+
+      <!-- Right Quick Action + Mobile Menu Button -->
+      <div class="flex items-center gap-3">
+        <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-bgCard/80 px-3 py-1.5 font-mono text-xs text-textSecondary transition hover:border-accentPrimary/40 hover:text-accentPrimary">
+          <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu" class="inline-flex lg:hidden items-center justify-center rounded-lg border border-white/[0.08] bg-bgCard p-2 text-textSecondary hover:border-accentPrimary/40 hover:text-textPrimary focus:outline-none focus-visible:ring-2 focus-visible:ring-accentPrimary">
+          <svg id="burger-icon" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="close-icon" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-white/[0.08] bg-bgPrimary/95 px-5 py-5 backdrop-blur-xl">
+      <ul class="flex flex-col gap-2 text-sm font-medium">
+        <li><a href="#home" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Home</a></li>
+        <li><a href="#about" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">About</a></li>
+        <li><a href="#education" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Education</a></li>
+        <li><a href="#skills" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Skills</a></li>
+        <li><a href="#experience" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Experience</a></li>
+        <li><a href="#projects" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Projects</a></li>
+        <li><a href="#certifications" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Certifications</a></li>
+        <li><a href="#contact" class="mobile-link block rounded-lg px-3 py-2 text-textSecondary hover:bg-bgCard hover:text-accentPrimary">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="mx-auto flex min-h-[calc(100vh-4rem)] max-w-6xl items-center px-5 py-16 sm:px-8 lg:py-24">
+      <div class="grid w-full grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
+
+        <!-- Left Column: Identity, Headlines & CTAs -->
+        <div class="lg:col-span-7 flex flex-col items-start">
+          <!-- Eyebrow Metadata Badge -->
+          <div class="reveal inline-flex flex-wrap items-center gap-2 rounded-full border border-accentPrimary/25 bg-accentPrimary/[0.07] px-3.5 py-1.5 font-mono text-[11px] sm:text-xs text-accentPrimary mb-6">
+            <span class="pulse-dot h-2 w-2 rounded-full bg-accentPrimary"></span>
+            <span>PARSA DEHGHAN MANSHADI &middot; Computer Engineering Student &middot; University of Yazd &middot; Iran &middot; 5+ Years of Technical Learning</span>
+          </div>
+
+          <!-- Main Headline + Interactive Alternative Headline Toggle -->
+          <h1 id="hero-headline" class="reveal text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-[3.55rem] lg:leading-[1.08] headline-gradient mb-3">
+            Engineering the Future, One Line at a Time.
+          </h1>
+
+          <div class="reveal flex flex-wrap items-center gap-3 mb-5">
+            <p class="font-mono text-xs sm:text-sm text-accentSecondary">
+              // Beyond Code. Into Engineering.
+            </p>
+            <button
+              type="button"
+              id="headline-toggle"
+              class="rounded-md border border-white/[0.08] bg-bgCard px-2.5 py-0.5 font-mono text-[11px] text-textSecondary hover:border-accentPrimary/40 hover:text-accentPrimary transition"
+              title="Switch hero perspective"
+            >
+              Switch Motto ↻
+            </button>
+          </div>
+
+          <!-- Supporting Description -->
+          <p class="reveal max-w-2xl text-base sm:text-lg leading-relaxed text-textSecondary mb-8">
+            I'm <strong class="font-semibold text-textPrimary">Parsa Dehghan Manshadi</strong> — a Computer Engineering student at the University of Yazd, exploring the intersection of programming, software engineering, and modern computing technologies.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="reveal flex flex-wrap items-center gap-3.5 mb-9">
+            <a href="#projects" class="btn-emerald inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm">
+              <span>View My Projects</span>
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+
+            <a href="#about" class="btn-outline inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-medium">
+              <span>Explore My Journey</span>
+            </a>
+          </div>
+
+          <!-- Direct Verified Links -->
+          <div class="reveal flex flex-wrap items-center gap-5 border-t border-white/[0.08] pt-6 font-mono text-xs text-textSecondary">
+            <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 transition hover:text-accentPrimary">
+              <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub</span>
+            </a>
+            <span class="text-white/15" aria-hidden="true">/</span>
+            <a href="https://linkedin.com/in/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 transition hover:text-accentPrimary">
+              <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <span class="text-white/15" aria-hidden="true">/</span>
+            <span class="text-textSecondary">Yazd, Iran</span>
+          </div>
+        </div>
+
+        <!-- Right Column: Architectural Profile & Systems Specification Card -->
+        <div class="lg:col-span-5 reveal">
+          <div class="eng-card rounded-2xl p-6 sm:p-7">
+            <!-- Header Bar -->
+            <div class="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-6">
+              <div class="flex items-center gap-2 font-mono text-[11px] text-textSecondary">
+                <span class="h-2 w-2 rounded-full bg-accentPrimary"></span>
+                <span>PARSA.DEV // SYSTEM PROFILE</span>
+              </div>
+              <span class="rounded-md border border-accentPrimary/25 bg-accentPrimary/10 px-2 py-0.5 font-mono text-[10px] text-accentPrimary">
+                YAZD, IR
+              </span>
+            </div>
+
+            <!-- Portrait & Identity -->
+            <div class="flex items-center gap-4 mb-6">
+              <div class="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-accentPrimary/35 bg-bgSecondary shadow-lg">
+                <img
+                  src="parsa-dehghan-manshadi.jpg"
+                  alt="Parsa Dehghan Manshadi"
+                  loading="eager"
+                  class="h-full w-full object-cover object-top"
+                  onerror="this.style.display='none'; document.getElementById('pdm-monogram').style.display='flex';"
+                />
+                <div id="pdm-monogram" style="display:none;" class="h-full w-full items-center justify-center bg-gradient-to-br from-accentPrimary/20 to-accentSecondary/20 font-mono text-xl font-bold text-accentPrimary">
+                  PDM
+                </div>
+              </div>
+
+              <div>
+                <h2 class="text-lg font-bold text-textPrimary">Parsa Dehghan Manshadi</h2>
+                <p class="text-xs text-textSecondary mt-0.5">Computer Engineering Student &middot; University of Yazd</p>
+                <div class="mt-2.5 flex flex-wrap gap-1.5 font-mono text-[10px]">
+                  <span class="rounded border border-white/[0.08] bg-bgSecondary px-2 py-0.5 text-accentPrimary">Python</span>
+                  <span class="rounded border border-white/[0.08] bg-bgSecondary px-2 py-0.5 text-textPrimary">Django</span>
+                  <span class="rounded border border-white/[0.08] bg-bgSecondary px-2 py-0.5 text-textSecondary">Linux &amp; Net</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Pillar Selector -->
+            <div class="rounded-xl border border-white/[0.08] bg-bgPrimary/85 p-4">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-textSecondary mb-3">
+                <span>Engineering Pillars</span>
+                <span class="text-accentPrimary">5+ YRS LEARNING</span>
+              </div>
+
+              <div class="space-y-2.5" id="pillar-selector">
+                <button type="button" class="pillar-btn w-full text-left rounded-lg border border-accentPrimary/35 bg-accentPrimary/[0.08] p-3 transition">
+                  <div class="flex items-center justify-between font-mono text-xs">
+                    <span class="font-semibold text-textPrimary">01. Computer Engineering</span>
+                    <span class="text-[10px] text-accentPrimary">University of Yazd</span>
+                  </div>
+                  <p class="mt-1 text-xs text-textSecondary leading-relaxed">
+                    Building academic foundations in algorithms, computer architecture, software systems, and computational thinking.
+                  </p>
+                </button>
+
+                <button type="button" class="pillar-btn w-full text-left rounded-lg border border-white/[0.07] bg-bgSecondary/60 p-3 transition hover:border-white/20">
+                  <div class="flex items-center justify-between font-mono text-xs">
+                    <span class="font-semibold text-textPrimary">02. Python &amp; Software Development</span>
+                    <span class="text-[10px] text-accentSecondary">ID: MK-EM9DRJ</span>
+                  </div>
+                  <p class="mt-1 text-xs text-textSecondary leading-relaxed">
+                    Developing clean Python scripts, Django web applications, REST APIs, and structured automation workflows.
+                  </p>
+                </button>
+
+                <button type="button" class="pillar-btn w-full text-left rounded-lg border border-white/[0.07] bg-bgSecondary/60 p-3 transition hover:border-white/20">
+                  <div class="flex items-center justify-between font-mono text-xs">
+                    <span class="font-semibold text-textPrimary">03. Systems, Linux &amp; Networking</span>
+                    <span class="text-[10px] text-textSecondary">Deep Curiosity</span>
+                  </div>
+                  <p class="mt-1 text-xs text-textSecondary leading-relaxed">
+                    Understanding operating systems, TCP/IP routing, firewalls, MikroTik environments, and how systems interact beneath the surface.
+                  </p>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME SECTION -->
+    <section id="about" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal mb-12">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">01 // Personal Story</p>
+        <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+          About Me
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+        <!-- Editorial Biography -->
+        <div class="lg:col-span-7 reveal">
+          <div class="eng-card rounded-2xl p-7 sm:p-9 space-y-5 text-textSecondary leading-relaxed text-[15px] sm:text-base h-full">
+            <p>
+              I'm <strong class="font-semibold text-textPrimary">Parsa Dehghan Manshadi</strong>, a Computer Engineering student at the University of Yazd with more than five years of experience exploring programming, software development, and computer technologies.
+            </p>
+            <p>
+              My journey has been driven by curiosity about how computing systems work, how software is engineered, and how complex technical concepts can be transformed into practical solutions.
+            </p>
+            <p>
+              Over the years, I have explored <strong class="font-medium text-textPrimary">Python programming, Django development, REST APIs, automation, Linux environments, and computer networking</strong>. My learning approach emphasizes experimentation, practical implementation, and understanding the principles behind the technologies I use.
+            </p>
+            <p class="border-l-2 border-accentPrimary pl-4 text-textPrimary">
+              I see Computer Engineering as more than an academic discipline. It is an opportunity to understand the foundations of modern computing, develop stronger engineering capabilities, and contribute to the technologies shaping the future.
+            </p>
+          </div>
+        </div>
+
+        <!-- Core Engineering Principles -->
+        <div class="lg:col-span-5 reveal">
+          <div class="eng-card rounded-2xl p-7 sm:p-8 h-full">
+            <h3 class="font-mono text-xs uppercase tracking-wider text-accentPrimary mb-5">
+              Core Engineering Mindset
+            </h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accentPrimary"></span>
+                <div>
+                  <span class="block text-sm font-semibold text-textPrimary">Continuous Technical Learning</span>
+                  <span class="text-xs text-textSecondary">Sustained self-directed study across software engineering and core computer science.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accentPrimary"></span>
+                <div>
+                  <span class="block text-sm font-semibold text-textPrimary">Analytical Thinking</span>
+                  <span class="text-xs text-textSecondary">Deconstructing complex technical systems into clear, verifiable components.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accentSecondary"></span>
+                <div>
+                  <span class="block text-sm font-semibold text-textPrimary">Practical Experimentation</span>
+                  <span class="text-xs text-textSecondary">Learning by building scripts, configuring networks, and testing real implementations.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accentSecondary"></span>
+                <div>
+                  <span class="block text-sm font-semibold text-textPrimary">Engineering-Oriented Problem Solving</span>
+                  <span class="text-xs text-textSecondary">Focusing on maintainability, reliability, and structured architectural logic.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accentPrimary"></span>
+                <div>
+                  <span class="block text-sm font-semibold text-textPrimary">Understanding Systems Beyond the Surface</span>
+                  <span class="text-xs text-textSecondary">Investigating how protocols, operating systems, and code interact at lower layers.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EDUCATION — UNIVERSITY OF YAZD -->
+    <section id="education" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal mb-12">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">02 // Academic Milestone</p>
+        <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+          Education — University of Yazd
+        </h2>
+      </div>
+
+      <div class="reveal eng-card rounded-2xl p-7 sm:p-10">
+        <!-- University Identity Header -->
+        <div class="flex flex-col justify-between gap-6 border-b border-white/[0.08] pb-8 md:flex-row md:items-center">
+          <div class="flex items-start gap-4">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-accentPrimary/35 bg-accentPrimary/10 text-accentPrimary">
+              <svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
+              </svg>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <h3 class="text-xl sm:text-2xl font-bold text-textPrimary">University of Yazd</h3>
+                <span class="rounded-full border border-accentPrimary/35 bg-accentPrimary/10 px-3 py-0.5 font-mono text-[11px] font-medium text-accentPrimary">
+                  Computer Engineering Student
+                </span>
+              </div>
+              <p class="mt-1 text-base font-medium text-textPrimary">Field: Computer Engineering</p>
+              <p class="mt-1 font-mono text-xs text-textSecondary">Location: Yazd, Iran</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-white/[0.08] bg-bgSecondary px-4 py-3 font-mono text-xs">
+            <span class="block text-[10px] uppercase tracking-wider text-textSecondary">Academic Trajectory</span>
+            <span class="text-accentPrimary">B.Sc. Computer Engineering</span>
+          </div>
+        </div>
+
+        <!-- University Academic Direction & Curriculum Breakdown -->
+        <div class="mt-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+            <h4 class="text-sm font-semibold text-textPrimary">Computer Engineering Academic Direction</h4>
+            <span class="font-mono text-[11px] text-textSecondary">Structured progression across ongoing foundations, core curriculum &amp; future interests</span>
+          </div>
+
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+            <!-- Stage 1: Ongoing Studies -->
+            <div class="rounded-xl border border-accentPrimary/25 bg-bgSecondary/80 p-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-accentPrimary mb-3">
+                <span>01 // ONGOING STUDIES</span>
+                <span class="h-2 w-2 rounded-full bg-accentPrimary"></span>
+              </div>
+              <h5 class="text-sm font-semibold text-textPrimary mb-3">Foundational Computing</h5>
+              <ul class="space-y-2 text-xs text-textSecondary">
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentPrimary"></span>
+                  <span>Programming and Algorithms</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentPrimary"></span>
+                  <span>Computational Mathematics</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentPrimary"></span>
+                  <span>Structured Problem Solving</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Stage 2: Core Computer Engineering Track -->
+            <div class="rounded-xl border border-white/[0.08] bg-bgSecondary/80 p-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-accentSecondary mb-3">
+                <span>02 // CORE TRACK</span>
+                <span class="h-2 w-2 rounded-full bg-accentSecondary"></span>
+              </div>
+              <h5 class="text-sm font-semibold text-textPrimary mb-3">Systems &amp; Software Core</h5>
+              <ul class="space-y-2 text-xs text-textSecondary">
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentSecondary"></span>
+                  <span>Data Structures</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentSecondary"></span>
+                  <span>Computer Architecture</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentSecondary"></span>
+                  <span>Operating Systems</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentSecondary"></span>
+                  <span>Software Engineering</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-accentSecondary"></span>
+                  <span>Computer Networks &amp; Database Systems</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Stage 3: Future Academic Interests -->
+            <div class="rounded-xl border border-white/[0.08] bg-bgSecondary/80 p-5">
+              <div class="flex items-center justify-between font-mono text-[11px] text-textSecondary mb-3">
+                <span>03 // FUTURE INTERESTS</span>
+                <span class="h-2 w-2 rounded-full bg-textSecondary"></span>
+              </div>
+              <h5 class="text-sm font-semibold text-textPrimary mb-3">Advanced Specialization</h5>
+              <ul class="space-y-2 text-xs text-textSecondary">
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-textSecondary"></span>
+                  <span>Artificial Intelligence</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-textSecondary"></span>
+                  <span>Distributed &amp; Scalable Systems</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="h-1.5 w-1.5 rounded-full bg-textSecondary"></span>
+                  <span>Modern Software Infrastructure</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE — 5+ YEARS OF TECHNICAL LEARNING -->
+    <section id="experience" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal mb-12">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">03 // Journey &amp; Exploration</p>
+        <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+          5+ Years of Technical Learning
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 items-stretch">
+        <!-- Prominent Animated Stat Card -->
+        <div class="lg:col-span-5 reveal">
+          <div class="eng-card rounded-2xl p-8 sm:p-9 h-full flex flex-col justify-between">
+            <div>
+              <span class="inline-block rounded-md border border-accentPrimary/30 bg-accentPrimary/10 px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-accentPrimary mb-5">
+                Self-Directed Exploration
+              </span>
+
+              <div class="flex items-baseline gap-2 my-2">
+                <span id="years-counter" class="font-mono text-6xl sm:text-7xl font-extrabold tracking-tight text-accentPrimary">5+</span>
+                <span class="font-mono text-xl sm:text-2xl font-bold text-textPrimary">YEARS</span>
+              </div>
+
+              <h3 class="text-lg font-semibold text-textPrimary mt-2">
+                5+ Years of Technical Learning &amp; Exploration
+              </h3>
+
+              <p class="mt-4 text-sm leading-relaxed text-textSecondary">
+                Five years of continuous exploration across programming, software development, computer systems, and emerging technologies — driven by curiosity, experimentation, and a commitment to understanding technology at a deeper level.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-white/[0.08] font-mono text-xs text-textSecondary flex items-center justify-between">
+              <span>Focus</span>
+              <span class="text-accentPrimary">Curiosity &rarr; Implementation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Learning Timeline -->
+        <div class="lg:col-span-7 reveal">
+          <div class="eng-card rounded-2xl p-7 sm:p-9 h-full">
+            <h3 class="font-mono text-xs uppercase tracking-wider text-textSecondary mb-6">
+              Evolution of Technical Exploration
+            </h3>
+
+            <ol class="relative border-l border-white/15 ml-2.5 space-y-7">
+              <li class="ml-6">
+                <span class="absolute -left-[5px] mt-1.5 h-2.5 w-2.5 rounded-full bg-accentPrimary ring-4 ring-accentPrimary/20"></span>
+                <span class="font-mono text-[11px] text-accentPrimary">STAGE 03 &middot; PRESENT</span>
+                <h4 class="text-base font-semibold text-textPrimary mt-0.5">Computer Engineering &amp; Software Architecture</h4>
+                <p class="mt-1 text-xs sm:text-sm text-textSecondary leading-relaxed">
+                  Pursuing Computer Engineering at the University of Yazd while consolidating Python software engineering, clean architecture, and formal algorithmic foundations.
+                </p>
+              </li>
+
+              <li class="ml-6">
+                <span class="absolute -left-[5px] mt-1.5 h-2.5 w-2.5 rounded-full bg-accentSecondary ring-4 ring-accentSecondary/20"></span>
+                <span class="font-mono text-[11px] text-accentSecondary">STAGE 02 &middot; DEVELOPMENT &amp; INFRASTRUCTURE</span>
+                <h4 class="text-base font-semibold text-textPrimary mt-0.5">Python, Django, REST APIs &amp; Networking Labs</h4>
+                <p class="mt-1 text-xs sm:text-sm text-textSecondary leading-relaxed">
+                  Built Python automation scripts, explored Django backend development and REST APIs, and studied CCNA-level networking concepts, TCP/IP routing, firewalls, and MikroTik environments.
+                </p>
+              </li>
+
+              <li class="ml-6">
+                <span class="absolute -left-[5px] mt-1.5 h-2.5 w-2.5 rounded-full bg-textSecondary ring-4 ring-white/10"></span>
+                <span class="font-mono text-[11px] text-textSecondary">STAGE 01 &middot; FOUNDATIONAL CURIOSITY</span>
+                <h4 class="text-base font-semibold text-textPrimary mt-0.5">Linux Systems, Security Research &amp; Packet-Level Exploration</h4>
+                <p class="mt-1 text-xs sm:text-sm text-textSecondary leading-relaxed">
+                  Started exploring how digital systems operate beneath the surface through Linux command-line environments, CTF problem solving, and foundational security research tools.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROGRAMMING & TECHNICAL SKILLS -->
+    <section id="skills" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal flex flex-col justify-between gap-6 mb-12 lg:flex-row lg:items-end">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">04 // Technical Stack</p>
+          <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+            Programming &amp; Technical Skills
+          </h2>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div role="tablist" aria-label="Skill categories" class="inline-flex flex-wrap gap-1.5 rounded-xl border border-white/[0.08] bg-bgSecondary p-1.5">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" class="skill-filter-btn active rounded-lg border border-accentPrimary/35 bg-accentPrimary/15 px-3 py-1.5 font-mono text-xs font-medium text-accentPrimary transition">
+            All Domains
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="programming" class="skill-filter-btn rounded-lg border border-transparent px-3 py-1.5 font-mono text-xs text-textSecondary hover:text-textPrimary transition">
+            Programming &amp; Dev
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="engineering" class="skill-filter-btn rounded-lg border border-transparent px-3 py-1.5 font-mono text-xs text-textSecondary hover:text-textPrimary transition">
+            Computer Engineering
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="systems" class="skill-filter-btn rounded-lg border border-transparent px-3 py-1.5 font-mono text-xs text-textSecondary hover:text-textPrimary transition">
+            Systems &amp; Networking
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="explored" class="skill-filter-btn rounded-lg border border-transparent px-3 py-1.5 font-mono text-xs text-textSecondary hover:text-textPrimary transition">
+            Previously Explored
+          </button>
+        </div>
+      </div>
+
+      <!-- Categorized Skill Cards Grid (Zero fake percentages or ratings) -->
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2" id="skills-container">
+
+        <!-- Category 1: Programming & Software Development -->
+        <article data-skill-group="programming" class="skill-group-card reveal eng-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-accentPrimary/30 bg-accentPrimary/10 text-accentPrimary">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-textPrimary">Programming &amp; Software Development</h3>
+            </div>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-accentPrimary">01</span>
+          </div>
+          <p class="text-xs sm:text-sm text-textSecondary mb-5 leading-relaxed">
+            Building maintainable software applications, backend APIs, and practical automation workflows.
+          </p>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="rounded-lg border border-accentPrimary/25 bg-accentPrimary/[0.08] px-3 py-1.5 text-textPrimary">Python</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Django</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">REST APIs</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Automation Scripting</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Software Development</span>
+          </div>
+        </article>
+
+        <!-- Category 2: Computer Engineering -->
+        <article data-skill-group="engineering" class="skill-group-card reveal eng-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-accentSecondary/35 bg-accentSecondary/10 text-accentSecondary">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25zm.75-12h9v9h-9v-9z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-textPrimary">Computer Engineering</h3>
+            </div>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-accentSecondary">02</span>
+          </div>
+          <p class="text-xs sm:text-sm text-textSecondary mb-5 leading-relaxed">
+            Core computational principles, structured algorithmic reasoning, and architectural software design.
+          </p>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="rounded-lg border border-accentSecondary/30 bg-accentSecondary/[0.08] px-3 py-1.5 text-textPrimary">Programming Fundamentals</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Algorithms</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Computational Thinking</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Software Architecture</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Problem Solving</span>
+          </div>
+        </article>
+
+        <!-- Category 3: Systems & Networking -->
+        <article data-skill-group="systems" class="skill-group-card reveal eng-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-accentPrimary/30 bg-accentPrimary/10 text-accentPrimary">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-textPrimary">Systems &amp; Networking</h3>
+            </div>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-accentPrimary">03</span>
+          </div>
+          <p class="text-xs sm:text-sm text-textSecondary mb-5 leading-relaxed">
+            Operating system environments, network protocol behavior, routing configurations, and infrastructure fundamentals.
+          </p>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="rounded-lg border border-accentPrimary/25 bg-accentPrimary/[0.08] px-3 py-1.5 text-textPrimary">Linux</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">MikroTik</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">TCP/IP</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Routing</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">Firewalls</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textPrimary">CCNA-level Networking Concepts</span>
+          </div>
+        </article>
+
+        <!-- Category 4: Previously Explored Technologies -->
+        <article data-skill-group="explored" class="skill-group-card reveal eng-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-5">
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/[0.04] text-textPrimary">
+                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-textPrimary">Previously Explored Technologies</h3>
+            </div>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-textSecondary">04</span>
+          </div>
+          <p class="text-xs sm:text-sm text-textSecondary mb-5 leading-relaxed">
+            Earlier hands-on experimentation in security tooling and analytical problem solving that shaped my systems perspective.
+          </p>
+          <div class="flex flex-wrap gap-2 font-mono text-xs">
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textSecondary">Kali Linux</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textSecondary">Nmap</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textSecondary">Burp Suite</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textSecondary">Metasploit</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textSecondary">CTF Challenges</span>
+            <span class="rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 text-textSecondary">Security Research</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 7. PROJECTS & TECHNICAL WORK -->
+    <section id="projects" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal flex flex-col justify-between gap-4 mb-12 md:flex-row md:items-end">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">05 // Selected Technical Work</p>
+          <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+            Projects &amp; Engineering Exploration
+          </h2>
+        </div>
+
+        <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="btn-outline inline-flex items-center gap-2 rounded-xl px-4 py-2.5 font-mono text-xs">
+          <svg class="h-4 w-4 text-accentPrimary" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          <span>View All on GitHub</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+        <!-- Project 1: Personal Engineering Portfolio -->
+        <article class="reveal eng-card flex flex-col justify-between rounded-2xl p-7">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="rounded-md border border-accentPrimary/30 bg-accentPrimary/10 px-2.5 py-1 font-mono text-[11px] text-accentPrimary">
+                Active &middot; Production
+              </span>
+              <a href="https://github.com/parsadehghanmanshadi/parsadehghanmanshadi.github.io" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository for Personal Engineering Portfolio" class="text-textSecondary hover:text-accentPrimary transition">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-textPrimary">Personal Engineering Portfolio (parsadehghanmanshadi.github.io)</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-textSecondary">
+              Digital identity and static engineering portfolio built for GitHub Pages. Designed with a dark cyber-minimalist aesthetic, semantic HTML5 structure, structured Schema.org metadata, and hardware-accelerated motion design.
+            </p>
+
+            <div class="mt-4 space-y-2 text-xs text-textSecondary">
+              <p><strong class="text-textPrimary font-medium">Main Features:</strong> Responsive mobile-first grid, interactive canvas background, scroll-spy navigation, category-filtered skills, and verified credential integration.</p>
+              <p><strong class="text-textPrimary font-medium">Engineering Approach:</strong> Zero backend overhead, accessible reduced-motion support, and fast initial rendering.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-textSecondary">
+              <span class="rounded bg-bgSecondary px-2 py-0.5">HTML5</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">CSS / Tailwind</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">JavaScript</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">SEO / JSON-LD</span>
+            </div>
+            <a href="https://github.com/parsadehghanmanshadi/parsadehghanmanshadi.github.io" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-accentPrimary hover:underline">
+              Repository &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: Python Automation & Security Research Utilities -->
+        <article class="reveal eng-card flex flex-col justify-between rounded-2xl p-7">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="rounded-md border border-accentSecondary/30 bg-accentSecondary/10 px-2.5 py-1 font-mono text-[11px] text-accentSecondary">
+                Ongoing Exploration
+              </span>
+              <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="text-textSecondary hover:text-accentPrimary transition">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-textPrimary">Python Automation &amp; Security Research Utilities</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-textSecondary">
+              A collection of Python scripting experiments, network diagnostic helpers, and Linux workflow automation utilities developed across 5+ years of self-directed technical learning.
+            </p>
+
+            <div class="mt-4 space-y-2 text-xs text-textSecondary">
+              <p><strong class="text-textPrimary font-medium">Main Features:</strong> Command-line task automation, socket and TCP/IP inspection scripts, and structured log parsing.</p>
+              <p><strong class="text-textPrimary font-medium">Engineering Approach:</strong> Modular Python code prioritizing readability, standard library efficiency, and practical system utility.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-textSecondary">
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Python</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Linux</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">TCP/IP</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Scripting</span>
+            </div>
+            <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-accentPrimary hover:underline">
+              GitHub Profile &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: Django & REST API Web Architecture -->
+        <article class="reveal eng-card flex flex-col justify-between rounded-2xl p-7">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="rounded-md border border-accentPrimary/30 bg-accentPrimary/10 px-2.5 py-1 font-mono text-[11px] text-accentPrimary">
+                Software Engineering
+              </span>
+              <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="text-textSecondary hover:text-accentPrimary transition">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-textPrimary">Django &amp; REST API Web Architecture</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-textSecondary">
+              Backend web application prototypes exploring Django models, RESTful endpoint design, authentication workflows, and security-conscious server architecture.
+            </p>
+
+            <div class="mt-4 space-y-2 text-xs text-textSecondary">
+              <p><strong class="text-textPrimary font-medium">Main Features:</strong> Structured MVT application layouts, serialized JSON APIs, and clean data validation pipelines.</p>
+              <p><strong class="text-textPrimary font-medium">Engineering Approach:</strong> Separation of concerns, maintainable project structure, and security-first request handling.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-textSecondary">
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Python</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Django</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">REST APIs</span>
+            </div>
+            <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-accentPrimary hover:underline">
+              GitHub Profile &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4: Network Topology & RouterOS Lab Configurations -->
+        <article class="reveal eng-card flex flex-col justify-between rounded-2xl p-7">
+          <div>
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="rounded-md border border-accentSecondary/30 bg-accentSecondary/10 px-2.5 py-1 font-mono text-[11px] text-accentSecondary">
+                Systems &amp; Infrastructure
+              </span>
+              <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="text-textSecondary hover:text-accentPrimary transition">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-textPrimary">Network Topology &amp; RouterOS Lab Configurations</h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-textSecondary">
+              Practical networking lab experiments covering TCP/IP subnetting, static and dynamic routing, stateful firewall filtering, and MikroTik RouterOS administration.
+            </p>
+
+            <div class="mt-4 space-y-2 text-xs text-textSecondary">
+              <p><strong class="text-textPrimary font-medium">Main Features:</strong> Multi-segment routing topologies, packet flow inspection, and defensive firewall rule sets.</p>
+              <p><strong class="text-textPrimary font-medium">Engineering Approach:</strong> Grounded in CCNA-level networking fundamentals to understand communication from physical links up to application protocols.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5 font-mono text-[11px] text-textSecondary">
+              <span class="rounded bg-bgSecondary px-2 py-0.5">MikroTik</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">TCP/IP</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Routing</span>
+              <span class="rounded bg-bgSecondary px-2 py-0.5">Firewalls</span>
+            </div>
+            <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-accentPrimary hover:underline">
+              GitHub Profile &rarr;
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 8. CERTIFICATIONS — PYTHON -->
+    <section id="certifications" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal mb-12">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">06 // Verified Credential</p>
+        <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+          Certifications
+        </h2>
+      </div>
+
+      <div class="reveal eng-card group rounded-2xl p-7 sm:p-10">
+        <div class="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
+
+          <!-- Left: Python Emblem + Credential Metadata -->
+          <div class="flex flex-col sm:flex-row items-start gap-6">
+            <!-- Python-Inspired Geometric Emblem -->
+            <div class="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl border border-accentPrimary/35 bg-gradient-to-br from-accentPrimary/15 via-accentSecondary/10 to-bgSecondary shadow-inner">
+              <svg class="h-11 w-11" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M23.8 6C15.6 6 16.1 9.5 16.1 9.5V13.2H24V14.4H12.9C12.9 14.4 7.5 13.8 7.5 22.1C7.5 30.4 12.2 30.1 12.2 30.1H15V26.2C15 26.2 14.8 21.5 19.6 21.5H27.5C27.5 21.5 31.9 21.6 31.9 17.3V10.2C31.9 10.2 32.6 6 23.8 6ZM19.4 8.5C20.2 8.5 20.9 9.2 20.9 10C20.9 10.8 20.2 11.5 19.4 11.5C18.6 11.5 17.9 10.8 17.9 10C17.9 9.2 18.6 8.5 19.4 8.5Z" fill="#00D9A5"/>
+                <path d="M24.2 42C32.4 42 31.9 38.5 31.9 38.5V34.8H24V33.6H35.1C35.1 33.6 40.5 34.2 40.5 25.9C40.5 17.6 35.8 17.9 35.8 17.9H33V21.8C33 21.8 33.2 26.5 28.4 26.5H20.5C20.5 26.5 16.1 26.4 16.1 30.7V37.8C16.1 37.8 15.4 42 24.2 42ZM28.6 39.5C27.8 39.5 27.1 38.8 27.1 38C27.1 37.2 27.8 36.5 28.6 36.5C29.4 36.5 30.1 37.2 30.1 38C30.1 38.8 29.4 39.5 28.6 39.5Z" fill="#00A88A"/>
+              </svg>
+            </div>
+
+            <div>
+              <!-- Verification Indicator Badge -->
+              <div class="inline-flex items-center gap-1.5 rounded-full border border-accentPrimary/35 bg-accentPrimary/10 px-3 py-1 font-mono text-[11px] font-medium text-accentPrimary mb-3">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M16.403 12.652a3 3 0 000-5.304 3 3 0 00-3.75-3.751 3 3 0 00-5.305 0 3 3 0 00-3.751 3.75 3 3 0 000 5.305 3 3 0 003.75 3.751 3 3 0 005.305 0 3 3 0 003.751-3.75zm-2.546-4.46a.75.75 0 00-1.214-.883l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+                </svg>
+                <span>Verified Official Credential</span>
+              </div>
+
+              <h3 class="text-2xl font-bold text-textPrimary group-hover:text-accentPrimary transition-colors">
+                Python Programming Certificate
+              </h3>
+
+              <p class="mt-1.5 text-sm text-textSecondary">
+                Institution: <strong class="font-semibold text-textPrimary">Maktabkhooneh</strong>
+              </p>
+
+              <!-- Certificate ID & Copy Button -->
+              <div class="mt-4 flex flex-wrap items-center gap-3">
+                <div class="inline-flex items-center gap-2 rounded-lg border border-white/[0.08] bg-bgSecondary px-3 py-1.5 font-mono text-xs">
+                  <span class="text-textSecondary">Certificate ID:</span>
+                  <span class="font-semibold text-accentPrimary">MK-EM9DRJ</span>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="copyToClipboard('MK-EM9DRJ', 'Certificate ID MK-EM9DRJ copied')"
+                  class="inline-flex items-center gap-1.5 rounded-lg border border-white/[0.08] bg-bgPrimary px-3 py-1.5 font-mono text-[11px] text-textSecondary transition hover:border-accentPrimary/40 hover:text-textPrimary"
+                  aria-label="Copy Certificate ID MK-EM9DRJ"
+                >
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+                  </svg>
+                  <span>Copy ID</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Prominent Verify Certificate Button -->
+          <div class="flex shrink-0 flex-col items-start lg:items-end gap-2">
+            <a
+              href="https://www.maktabkhooneh.org/certificates/MK-EM9DRJ/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-emerald inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm"
+            >
+              <span>Verify Certificate</span>
+              <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+            <span class="font-mono text-[11px] text-textSecondary">maktabkhooneh.org/certificates/MK-EM9DRJ/</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT & SOCIAL IDENTITY -->
+    <section id="contact" class="mx-auto max-w-6xl px-5 py-24 sm:px-8 border-t border-white/[0.08]">
+      <div class="reveal mb-12">
+        <p class="font-mono text-xs uppercase tracking-[0.2em] text-accentPrimary mb-2">07 // Contact &amp; Channels</p>
+        <h2 class="text-3xl font-bold tracking-tight text-textPrimary sm:text-4xl">
+          Connect With Me
+        </h2>
+        <p class="mt-3 max-w-2xl text-sm sm:text-base text-textSecondary">
+          Open to conversations around software development, Python engineering, computer engineering studies, and collaborative technical projects.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <!-- Contact Email Card -->
+        <div class="reveal eng-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-accentPrimary/30 bg-accentPrimary/10 text-accentPrimary mb-5">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 7l-10 7L2 7" />
+              </svg>
+            </div>
+            <h3 class="text-base font-bold text-textPrimary">Email</h3>
+            <p class="mt-1 font-mono text-xs text-textSecondary break-all">parsadehghanmanshadidev@gmail.com</p>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center gap-2.5">
+            <a href="mailto:parsadehghanmanshadidev@gmail.com" class="btn-emerald inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs">
+              <span>Send Email</span>
+            </a>
+            <button
+              type="button"
+              onclick="copyToClipboard('parsadehghanmanshadidev@gmail.com', 'Email address copied to clipboard')"
+              class="btn-outline inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 font-mono text-xs"
+            >
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- GitHub Profile Card -->
+        <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="reveal eng-card group rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-bgSecondary text-textPrimary group-hover:border-accentPrimary/40 group-hover:text-accentPrimary transition">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </div>
+              <span class="font-mono text-xs text-textSecondary group-hover:text-accentPrimary transition">&nearr;</span>
+            </div>
+            <h3 class="text-base font-bold text-textPrimary">GitHub</h3>
+            <p class="mt-1 font-mono text-xs text-textSecondary">github.com/parsadehghanmanshadi</p>
+          </div>
+          <p class="mt-6 font-mono text-xs text-accentPrimary">Inspect repositories &amp; code &rarr;</p>
+        </a>
+
+        <!-- LinkedIn Profile Card -->
+        <a href="https://linkedin.com/in/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="reveal eng-card group rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-bgSecondary text-textPrimary group-hover:border-accentPrimary/40 group-hover:text-accentPrimary transition">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <span class="font-mono text-xs text-textSecondary group-hover:text-accentPrimary transition">&nearr;</span>
+            </div>
+            <h3 class="text-base font-bold text-textPrimary">LinkedIn</h3>
+            <p class="mt-1 font-mono text-xs text-textSecondary">linkedin.com/in/parsadehghanmanshadi</p>
+          </div>
+          <p class="mt-6 font-mono text-xs text-accentPrimary">Connect professionally &rarr;</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. MINIMALIST FOOTER -->
+  <footer class="relative z-10 border-t border-white/[0.08] bg-bgSecondary/60 py-10">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 sm:flex-row sm:px-8">
+      <div class="flex items-center gap-3">
+        <span class="pulse-dot h-2 w-2 rounded-full bg-accentPrimary" aria-hidden="true"></span>
+        <div>
+          <p class="text-sm font-medium text-textPrimary">Designed &amp; Built by Parsa Dehghan Manshadi.</p>
+          <p class="font-mono text-xs text-textSecondary mt-0.5">&copy; 2026 PARSA.DEV — Engineering Through Curiosity.</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-5 font-mono text-xs text-textSecondary">
+        <a href="https://github.com/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="hover:text-accentPrimary transition">GitHub</a>
+        <a href="https://linkedin.com/in/parsadehghanmanshadi" target="_blank" rel="noopener noreferrer" class="hover:text-accentPrimary transition">LinkedIn</a>
+        <a href="mailto:parsadehghanmanshadidev@gmail.com" class="hover:text-accentPrimary transition">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Motion, Canvas & UI Logic -->
+  <script>
+    (function () {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* 1. Subtle Interactive Dot-Grid Canvas */
+      const canvas = document.getElementById('bg-canvas');
+      const ctx = canvas ? canvas.getContext('2d') : null;
+      let width = 0;
+      let height = 0;
+      let pointerX = -9999;
+      let pointerY = -9999;
+
+      function resizeCanvas() {
+        if (!canvas || !ctx) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        if (prefersReducedMotion) drawStaticDots();
+      }
+
+      function drawStaticDots() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width, height);
+        const step = 38;
+        ctx.fillStyle = 'rgba(146, 156, 151, 0.08)';
+        for (let x = step / 2; x < width; x += step) {
+          for (let y = step / 2; y < height; y += step) {
+            ctx.fillRect(x, y, 1.2, 1.2);
+          }
+        }
+      }
+
+      function animateGrid() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width, height);
+        const step = 38;
+        const radius = 210;
+
+        for (let x = step / 2; x < width; x += step) {
+          for (let y = step / 2; y < height; y += step) {
+            const dist = Math.hypot(x - pointerX, y - pointerY);
+            if (dist < radius) {
+              const factor = 1 - dist / radius;
+              ctx.fillStyle = `rgba(0, 217, 165, ${0.10 + factor * 0.42})`;
+              ctx.beginPath();
+              ctx.arc(x, y, 0.8 + factor * 0.9, 0, Math.PI * 2);
+              ctx.fill();
+            } else {
+              ctx.fillStyle = 'rgba(146, 156, 151, 0.075)';
+              ctx.fillRect(x, y, 1.2, 1.2);
+            }
+          }
+        }
+        requestAnimationFrame(animateGrid);
+      }
+
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas, { passive: true });
+      if (!prefersReducedMotion) {
+        requestAnimationFrame(animateGrid);
+      }
+
+      /* 2. Card Spotlight Tracking */
+      const engCards = document.querySelectorAll('.eng-card');
+      document.addEventListener('mousemove', (e) => {
+        pointerX = e.clientX;
+        pointerY = e.clientY;
+        if (prefersReducedMotion) return;
+
+        engCards.forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          if (
+            e.clientX >= rect.left - 80 &&
+            e.clientX <= rect.right + 80 &&
+            e.clientY >= rect.top - 80 &&
+            e.clientY <= rect.bottom + 80
+          ) {
+            card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+            card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+          }
+        });
+      }, { passive: true });
+
+      /* 3. Hero Headline Switcher */
+      const headlineEl = document.getElementById('hero-headline');
+      const headlineToggle = document.getElementById('headline-toggle');
+      const headlines = [
+        'Engineering the Future, One Line at a Time.',
+        'Beyond Code. Into Engineering.'
+      ];
+      let headlineIdx = 0;
+
+      if (headlineEl && headlineToggle) {
+        headlineToggle.addEventListener('click', () => {
+          headlineIdx = (headlineIdx + 1) % headlines.length;
+          headlineEl.style.opacity = '0';
+          setTimeout(() => {
+            headlineEl.textContent = headlines[headlineIdx];
+            headlineEl.style.opacity = '1';
+          }, 160);
+        });
+      }
+
+      /* 4. Interactive Hero Pillar Selector */
+      const pillarBtns = document.querySelectorAll('.pillar-btn');
+      pillarBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          pillarBtns.forEach((item) => {
+            item.classList.remove('border-accentPrimary/35', 'bg-accentPrimary/[0.08]');
+            item.classList.add('border-white/[0.07]', 'bg-bgSecondary/60');
+          });
+          btn.classList.remove('border-white/[0.07]', 'bg-bgSecondary/60');
+          btn.classList.add('border-accentPrimary/35', 'bg-accentPrimary/[0.08]');
+        });
+      });
+
+      /* 5. Interactive Skills Category Filtering */
+      const filterBtns = document.querySelectorAll('.skill-filter-btn');
+      const skillCards = document.querySelectorAll('.skill-group-card');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter');
+
+          filterBtns.forEach((b) => {
+            b.setAttribute('aria-selected', 'false');
+            b.classList.remove('active', 'border-accentPrimary/35', 'bg-accentPrimary/15', 'text-accentPrimary', 'font-medium');
+            b.classList.add('border-transparent', 'text-textSecondary');
+          });
+
+          btn.setAttribute('aria-selected', 'true');
+          btn.classList.add('active', 'border-accentPrimary/35', 'bg-accentPrimary/15', 'text-accentPrimary', 'font-medium');
+          btn.classList.remove('border-transparent', 'text-textSecondary');
+
+          skillCards.forEach((card) => {
+            const group = card.getAttribute('data-skill-group');
+            if (selected === 'all' || group === selected) {
+              card.style.display = 'block';
+              requestAnimationFrame(() => {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+              });
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      /* 6. Animated Counter for 5+ Years of Technical Learning */
+      const counterEl = document.getElementById('years-counter');
+      if (counterEl && 'IntersectionObserver' in window && !prefersReducedMotion) {
+        const counterObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              let current = 0;
+              const target = 5;
+              const stepTime = 140;
+              const timer = setInterval(() => {
+                current += 1;
+                counterEl.textContent = current >= target ? '5+' : `${current}`;
+                if (current >= target) clearInterval(timer);
+              }, stepTime);
+              counterObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        counterObserver.observe(counterEl);
+      }
+
+      /* 7. Scroll-Triggered Reveal Choreography */
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !prefersReducedMotion) {
+        const revealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+        );
+        revealItems.forEach((item) => revealObserver.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add('is-visible'));
+      }
+
+      /* 8. Sticky Header Scroll Adaptation, Active-Section Scroll-Spy & Mobile Drawer */
+      const siteHeader = document.getElementById('site-header');
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const burgerIcon = document.getElementById('burger-icon');
+      const closeIcon = document.getElementById('close-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      function handleScroll() {
+        if (siteHeader) {
+          siteHeader.classList.toggle('is-scrolled', window.scrollY > 18);
+        }
+
+        const scrollPosition = window.scrollY + 150;
+        let currentSection = 'home';
+
+        sections.forEach((sec) => {
+          if (scrollPosition >= sec.offsetTop) {
+            currentSection = sec.id;
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.toggle('active', link.getAttribute('data-nav') === currentSection);
+        });
+      }
+
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      function setMobileDrawer(open) {
+        if (!mobileDrawer || !mobileToggle) return;
+        mobileDrawer.classList.toggle('hidden', !open);
+        mobileToggle.setAttribute('aria-expanded', String(open));
+        if (burgerIcon && closeIcon) {
+          burgerIcon.classList.toggle('hidden', open);
+          closeIcon.classList.toggle('hidden', !open);
+        }
+      }
+
+      if (mobileToggle) {
+        mobileToggle.addEventListener('click', () => {
+          const isOpen = mobileDrawer && !mobileDrawer.classList.contains('hidden');
+          setMobileDrawer(!isOpen);
+        });
+      }
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener('click', () => setMobileDrawer(false));
+      });
+
+      /* 9. Reliable Clipboard Copy Helper with Toast Notification */
+      let toastTimer;
+      window.copyToClipboard = function (value, feedbackText) {
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toast-text');
+
+        const helperInput = document.createElement('textarea');
+        helperInput.value = value;
+        helperInput.setAttribute('readonly', '');
+        helperInput.style.position = 'fixed';
+        helperInput.style.opacity = '0';
+        document.body.appendChild(helperInput);
+        helperInput.select();
+
+        try {
+          document.execCommand('copy');
+          if (toast && toastText) {
+            toastText.textContent = feedbackText || 'Copied to clipboard';
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+              toast.classList.remove('show');
+            }, 2600);
+          }
+        } catch (error) {
+          console.error('Clipboard copy failed:', error);
+        } finally {
+          document.body.removeChild(helperInput);
+        }
+      };
+    })();
+  </script>
 </body>
 </html>
